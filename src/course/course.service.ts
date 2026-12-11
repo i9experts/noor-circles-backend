@@ -146,9 +146,10 @@ export class CourseService implements OnModuleInit, OnModuleDestroy {
   }
 
   /**
-   * Generation Alpha: 60 short audio lessons for murabbis. Created hidden from
-   * the marketplace; an admin uploads its MP3s ("1.1 - Meet Generation
-   * Alpha.mp3" …) and then publishes it.
+   * Understanding Generation Alpha: 60 short Urdu audio lessons for murabbis
+   * who have finished Asaas, with a 20-question assessment and a reflection.
+   * Created hidden from the marketplace; an admin uploads its MP3s ("1.1 -
+   * Meet Generation Alpha.mp3" …) and then publishes it.
    */
   async seedGenerationAlpha() {
     const c = generationAlphaContent as any;
@@ -158,7 +159,8 @@ export class CourseService implements OnModuleInit, OnModuleDestroy {
       try {
         course = await this.courseModel.create({
           key: GENERATION_ALPHA_KEY, title: c.title, titleUr: c.titleUr, audience: 'murabbi', tier: null,
-          summary: c.summary, summaryUr: c.summaryUr, category: c.category, badge: 'Generation Alpha',
+          summary: c.summary, summaryUr: c.summaryUr, category: c.category, badge: c.badge, prerequisites: c.prerequisites,
+          questions: c.questions, reflectionPrompt: c.reflectionPrompt, reflectionMinChars: c.reflectionMinChars,
           published: false, position: (last?.position ?? 0) + 10,
         });
       } catch (err: any) {
@@ -175,7 +177,8 @@ export class CourseService implements OnModuleInit, OnModuleDestroy {
         { upsert: true, new: true },
       );
       await this.lessonModel.insertMany(s.lessons.map((l: any) => ({
-        course: course._id, section: section._id, code: l.code, order: ++order, title: l.title, topic: l.topic, durationSec: l.durationSec,
+        course: course._id, section: section._id, code: l.code, order: ++order, title: l.title, topic: l.topic,
+        durationSec: l.durationSec, transcript: l.transcript,
       })), { ordered: false }).catch((err) => { if (err?.code !== 11000) throw err; });
     }
     this.logger.log(`Seeded the Generation Alpha course: ${order} lessons.`);
