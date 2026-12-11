@@ -1,0 +1,1090 @@
+{
+ "key": "generation-alpha",
+ "title": "Understanding Generation Alpha",
+ "titleUr": "جنریشن الفا کو سمجھنا",
+ "summary": "Asaas teaches how to be a murabbi; this course teaches who you are sitting with. 60 short Urdu audio lessons on how today's children (ages 6–13) think, feel and learn: screens and attention, online safety, identity and faith questions, emotions, teaching in the circle, connection before correction, and partnering with parents.",
+ "summaryUr": "اساس ٹریننگ سکھاتی ہے کہ مربی کیسے بنتے ہیں؛ یہ تربیت بتاتی ہے کہ آپ کے سامنے کون بیٹھا ہے۔ آج کے بچوں (چھ سے تیرہ سال) کے بارے میں 60 مختصر آڈیو اسباق: اسکرین اور توجہ، آن لائن حفاظت، پہچان اور ایمان کے سوالات، جذبات، حلقے میں تدریس، اصلاح سے پہلے تعلق، اور والدین کے ساتھ شراکت۔",
+ "category": "Tier 2",
+ "badge": "Gen Alpha Ready Murabbi",
+ "prerequisites": [
+  "asaas-tier1"
+ ],
+ "reflectionPrompt": "Think of one child in your circle. Write three sentences: what you have noticed about how they learn and what holds their attention; one change you will make in your next session because of this course; and one du'a you will make for that child. (Use the child's first name only, as on the family page. Never write anything that could identify them outside the portal.)",
+ "reflectionMinChars": 150,
+ "questions": [
+  {
+   "question": "Most children in Noor Circles today belong to which generation?",
+   "questionEn": "",
+   "options": [
+    "Millennials",
+    "Gen Z",
+    "Generation Alpha",
+    "Baby boomers"
+   ],
+   "correctIndex": 2,
+   "explanation": "",
+   "sourceLesson": "GA1-01",
+   "module": "Module 1: Who are Generation Alpha?"
+  },
+  {
+   "question": "What makes Generation Alpha different from Gen Z?",
+   "questionEn": "",
+   "options": [
+    "They don't use technology",
+    "They were born after touchscreens and apps were already everywhere",
+    "They don't go to school",
+    "They prefer books to screens"
+   ],
+   "correctIndex": 1,
+   "explanation": "",
+   "sourceLesson": "GA1-02",
+   "module": "Module 1: Who are Generation Alpha?"
+  },
+  {
+   "question": "What does Islam say about children's original nature (fitrah)?",
+   "questionEn": "",
+   "options": [
+    "It changes with every generation",
+    "Every child is born on the fitrah, which does not change",
+    "Only some children have it",
+    "It is formed by technology"
+   ],
+   "correctIndex": 1,
+   "explanation": "",
+   "sourceLesson": "GA1-06",
+   "module": "Module 1: Who are Generation Alpha?"
+  },
+  {
+   "question": "Which part of the brain, responsible for self-control, is still developing in children?",
+   "questionEn": "",
+   "options": [
+    "The front part (prefrontal cortex)",
+    "The ears",
+    "The heart",
+    "None, it is fully developed"
+   ],
+   "correctIndex": 0,
+   "explanation": "",
+   "sourceLesson": "GA2-01",
+   "module": "Module 2: The Digital-Native Brain"
+  },
+  {
+   "question": "Why do short videos make it hard to stop watching?",
+   "questionEn": "",
+   "options": [
+    "They are boring",
+    "Each new video gives a small, unpredictable reward (dopamine)",
+    "They are educational",
+    "They have no sound"
+   ],
+   "correctIndex": 1,
+   "explanation": "",
+   "sourceLesson": "GA2-02",
+   "module": "Module 2: The Digital-Native Brain"
+  },
+  {
+   "question": "Healthy boredom helps children…",
+   "questionEn": "",
+   "options": [
+    "waste time",
+    "become creative and think",
+    "sleep",
+    "nothing"
+   ],
+   "correctIndex": 1,
+   "explanation": "",
+   "sourceLesson": "GA2-04",
+   "module": "Module 2: The Digital-Native Brain"
+  },
+  {
+   "question": "Is multitasking efficient for the brain?",
+   "questionEn": "",
+   "options": [
+    "Yes, always",
+    "No, the brain switches tasks and loses focus each time",
+    "Only for children",
+    "Only on phones"
+   ],
+   "correctIndex": 1,
+   "explanation": "",
+   "sourceLesson": "GA2-05",
+   "module": "Module 2: The Digital-Native Brain"
+  },
+  {
+   "question": "An algorithm on a video app mainly shows children…",
+   "questionEn": "",
+   "options": [
+    "what parents choose",
+    "what is most beneficial",
+    "what keeps them watching longest",
+    "random videos"
+   ],
+   "correctIndex": 2,
+   "explanation": "",
+   "sourceLesson": "GA3-01",
+   "module": "Module 3: Screens, Algorithms & Online Safety"
+  },
+  {
+   "question": "Which is a warning sign of online grooming?",
+   "questionEn": "",
+   "options": [
+    "A child plays outdoor games",
+    "An online \"friend\" asks the child to keep secrets or move to private chat",
+    "A child reads Qur'an",
+    "A child talks to cousins"
+   ],
+   "correctIndex": 1,
+   "explanation": "",
+   "sourceLesson": "GA3-04",
+   "module": "Module 3: Screens, Algorithms & Online Safety"
+  },
+  {
+   "question": "If a child tells you about something harmful online, your first response should be…",
+   "questionEn": "",
+   "options": [
+    "shout at them",
+    "take their phone forever",
+    "stay calm, listen, thank them for telling you, then involve parents",
+    "ignore it"
+   ],
+   "correctIndex": 2,
+   "explanation": "",
+   "sourceLesson": "GA3-07",
+   "module": "Module 3: Screens, Algorithms & Online Safety"
+  },
+  {
+   "question": "When a child asks a difficult question about Allah, a murabbi should…",
+   "questionEn": "",
+   "options": [
+    "tell them never to ask",
+    "welcome the question, praise their curiosity and answer simply and honestly",
+    "change the subject",
+    "laugh"
+   ],
+   "correctIndex": 1,
+   "explanation": "",
+   "sourceLesson": "GA4-04",
+   "module": "Module 4: Identity, Belonging & Faith"
+  },
+  {
+   "question": "What helps a child feel they belong in the circle?",
+   "questionEn": "",
+   "options": [
+    "Long lectures",
+    "Being known by name, noticed and valued",
+    "Strict silence",
+    "Competition only"
+   ],
+   "correctIndex": 1,
+   "explanation": "",
+   "sourceLesson": "GA4-06",
+   "module": "Module 4: Identity, Belonging & Faith"
+  },
+  {
+   "question": "A good first step when a child has a big emotion is…",
+   "questionEn": "",
+   "options": [
+    "Help them name the feeling",
+    "Tell them to stop crying",
+    "Send them outside",
+    "Ignore it"
+   ],
+   "correctIndex": 0,
+   "explanation": "",
+   "sourceLesson": "GA5-02",
+   "module": "Module 5: Emotions, Anxiety & Resilience"
+  },
+  {
+   "question": "Constant comparison on social media mostly harms a child's…",
+   "questionEn": "",
+   "options": [
+    "eyesight",
+    "self-worth",
+    "handwriting",
+    "appetite"
+   ],
+   "correctIndex": 1,
+   "explanation": "",
+   "sourceLesson": "GA5-04",
+   "module": "Module 5: Emotions, Anxiety & Resilience"
+  },
+  {
+   "question": "The \"7-minute rule\" suggests…",
+   "questionEn": "",
+   "options": [
+    "circles should last 7 minutes",
+    "change the activity every 7 to 10 minutes",
+    "speak for 7 minutes without stopping",
+    "7 children per circle"
+   ],
+   "correctIndex": 1,
+   "explanation": "",
+   "sourceLesson": "GA6-01",
+   "module": "Module 6: Teaching Gen Alpha in the Circle"
+  },
+  {
+   "question": "Which teaching approach holds Gen Alpha attention best?",
+   "questionEn": "",
+   "options": [
+    "Reading notes aloud",
+    "Stories, questions, movement and hands-on activity",
+    "Silence",
+    "Long instructions"
+   ],
+   "correctIndex": 1,
+   "explanation": "",
+   "sourceLesson": "GA6-03",
+   "module": "Module 6: Teaching Gen Alpha in the Circle"
+  },
+  {
+   "question": "The Prophet ﷺ prolonged his sujood when his grandson climbed on his back. This teaches…",
+   "questionEn": "",
+   "options": [
+    "Children should not come to the masjid",
+    "Patience and mercy with children",
+    "Prayer should be short",
+    "Nothing"
+   ],
+   "correctIndex": 1,
+   "explanation": "",
+   "sourceLesson": "GA7-01",
+   "module": "Module 7: Connection Before Correction"
+  },
+  {
+   "question": "What is the best way to correct a child's mistake?",
+   "questionEn": "",
+   "options": [
+    "In front of everyone",
+    "With a nickname",
+    "Privately, calmly, focusing on the action, not the child",
+    "Never correct"
+   ],
+   "correctIndex": 2,
+   "explanation": "",
+   "sourceLesson": "GA7-03",
+   "module": "Module 7: Connection Before Correction"
+  },
+  {
+   "question": "What should a murabbi praise most?",
+   "questionEn": "",
+   "options": [
+    "Only results",
+    "Only the smartest child",
+    "Effort, honesty and improvement",
+    "Expensive things"
+   ],
+   "correctIndex": 2,
+   "explanation": "",
+   "sourceLesson": "GA7-05",
+   "module": "Module 7: Connection Before Correction"
+  },
+  {
+   "question": "The strongest lesson about screens for children is…",
+   "questionEn": "",
+   "options": [
+    "a lecture",
+    "a punishment",
+    "the murabbi's and parents' own example",
+    "a ban on all technology"
+   ],
+   "correctIndex": 2,
+   "explanation": "",
+   "sourceLesson": "GA8-05",
+   "module": "Module 8: Parents, Partnership & the Murabbi as Role Model"
+  }
+ ],
+ "sections": [
+  {
+   "key": "m1",
+   "order": 1,
+   "title": "Module 1: Who are Generation Alpha?",
+   "titleUr": "جنریشن الفا کون ہیں؟",
+   "meta": "7 lessons · about 4.5 min",
+   "lessons": [
+    {
+     "code": "GA1-01",
+     "title": "Meet Generation Alpha",
+     "topic": "1.1",
+     "durationSec": 40.8,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "السلام علیکم۔ اس تربیت میں خوش آمدید۔ آپ کے حلقے میں جو بچے بیٹھتے ہیں، ان کی عمر چھ سے تیرہ سال ہے۔ یہ سب تقریباً دو ہزار تیرہ کے بعد پیدا ہوئے۔ دنیا انہیں Generation Alpha کہتی ہے، یعنی وہ پہلی نسل جو پوری کی پوری اکیسویں صدی میں پیدا ہوئی۔ اساس ٹریننگ نے آپ کو سکھایا کہ مربی کیسے بنتے ہیں۔ یہ تربیت آپ کو بتائے گی کہ آپ کے سامنے کون بیٹھا ہے۔ ان کا ذہن کیسے سوچتا ہے، ان کا دل کیا محسوس کرتا ہے، اور ہم محبت اور امید کے ساتھ ان تک کیسے پہنچ سکتے ہیں۔ آئیے شروع کرتے ہیں، بسم اللہ۔"
+      }
+     ]
+    },
+    {
+     "code": "GA1-02",
+     "title": "Born with a Touchscreen",
+     "topic": "1.2",
+     "durationSec": 37.1,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "ذرا سوچیے، جب آپ بچے تھے تو موبائل فون کیسا تھا؟ شاید گھر میں ایک ہی فون ہوتا تھا۔ Generation Alpha کے لیے ایسا نہیں۔ دو ہزار دس میں پہلا iPad آیا، اور اسی سال کے آس پاس یہ نسل پیدا ہونا شروع ہوئی۔ ان بچوں نے بولنا سیکھنے سے پہلے اسکرین پر انگلی پھیرنا سیکھ لیا۔ ان کے لیے ویڈیو، گیم اور ایپ کوئی نئی چیز نہیں، بلکہ زندگی کا حصہ ہیں۔ اس لیے جب کوئی بچہ کتاب کے صفحے کو انگلی سے زوم کرنے کی کوشش کرے، تو ہنسیں نہیں۔ یہ اس کی دنیا کا عکس ہے۔"
+      }
+     ]
+    },
+    {
+     "code": "GA1-03",
+     "title": "Generations at a Glance",
+     "topic": "1.3",
+     "durationSec": 37.1,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "ہر نسل اپنے زمانے سے بنتی ہے۔ آپ کے والدین کی نسل نے ریڈیو اور اخبار دیکھے۔ Millennials نے کمپیوٹر اور انٹرنیٹ کو آتے دیکھا۔ Gen Z نے سوشل میڈیا کے ساتھ جوانی گزاری۔ اور Generation Alpha نے ایسی دنیا میں آنکھ کھولی جہاں سب کچھ پہلے سے جیب میں موجود تھا۔ اس فرق کو سمجھنا ضروری ہے، کیونکہ جو طریقہ ہم پر کام کرتا تھا، ضروری نہیں کہ ان پر بھی کام کرے۔ ایک اچھا مربی اپنے بچپن کو معیار نہیں بناتا، بلکہ بچے کے آج کو سمجھتا ہے۔"
+      }
+     ]
+    },
+    {
+     "code": "GA1-04",
+     "title": "Growing Up in Pakistan Today",
+     "topic": "1.4",
+     "durationSec": 39.0,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "ہمارے بچے دو دنیاؤں میں جی رہے ہیں۔ ایک طرف گھر، محلہ، مسجد، دادا دادی اور خاندان کی روایات۔ دوسری طرف اسکرین، جہاں دنیا بھر کی ثقافت ایک لمحے میں ان تک پہنچتی ہے۔ کراچی کا ایک بچہ صبح قرآن پڑھتا ہے اور شام کو کسی دوسرے ملک کے گیمر کی ویڈیو دیکھتا ہے۔ اسکول کا دباؤ ہے، ٹیوشن ہے، والدین کے لمبے کام کے اوقات ہیں۔ اس سب میں بچے کو ایک ایسے قابلِ اعتماد شخص کی ضرورت ہے جو اسے سنے، سمجھے، اور اللہ سے جوڑے۔ یہی آپ کا کردار ہے۔"
+      }
+     ]
+    },
+    {
+     "code": "GA1-05",
+     "title": "Not Better, Not Worse, Different",
+     "topic": "1.5",
+     "durationSec": 34.2,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "اکثر ہم کہتے ہیں: آج کل کے بچے بگڑ گئے ہیں۔ لیکن یہ سچ نہیں۔ یہ بچے بہتر یا بدتر نہیں، بس مختلف ہیں۔ یہ تیزی سے سیکھتے ہیں، سوال کرتے ہیں، نئی چیزیں جلدی سمجھ لیتے ہیں، اور ٹیکنالوجی ان کے لیے آسان ہے۔ ہاں، ان کی توجہ جلدی بٹتی ہے، صبر کم ہے، اور بوریت برداشت کرنا مشکل لگتا ہے۔ ایک مربی شکایت نہیں کرتا، بلکہ ان کی خوبیوں کو پہچانتا ہے اور ان کی کمزوریوں میں ان کا ہاتھ تھامتا ہے۔"
+      }
+     ]
+    },
+    {
+     "code": "GA1-06",
+     "title": "What Never Changes: the Fitrah",
+     "topic": "1.6",
+     "durationSec": 36.7,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "زمانہ بدلتا ہے، لیکن انسان کی فطرت نہیں بدلتی۔ نبی کریم ﷺ نے فرمایا کہ ہر بچہ فطرت پر پیدا ہوتا ہے۔ Generation Alpha کا بچہ بھی محبت چاہتا ہے، توجہ چاہتا ہے، سچ کو پہچانتا ہے، اور اپنے رب کی طرف کھنچتا ہے۔ اسکرین اس کی عادتیں بدل سکتی ہے، لیکن اس کے دل کی بنیاد وہی ہے۔ اس لیے مایوس نہ ہوں۔ آپ کا کام نئی فطرت بنانا نہیں، بلکہ اسی خوبصورت فطرت کو جگانا اور اس کی حفاظت کرنا ہے۔"
+      }
+     ]
+    },
+    {
+     "code": "GA1-07",
+     "title": "Why This Matters for a Murabbi",
+     "topic": "1.7",
+     "durationSec": 33.7,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "آپ ہفتے میں صرف ڈھائی گھنٹے بچوں کے ساتھ ہوتے ہیں، اور اسکرین شاید ہر روز کئی گھنٹے۔ تو کیا ہمارا اثر کم ہے؟ نہیں۔ ایک قابلِ اعتماد بڑا، جو بچے کو نام سے جانتا ہو، اس کا اثر بہت گہرا ہوتا ہے۔ لیکن یہ اثر تبھی ہوگا جب آپ بچے کی دنیا کو سمجھیں گے۔ اگلے ماڈیولز میں ہم دیکھیں گے کہ ان کا ذہن کیسے کام کرتا ہے، اسکرین ان پر کیا اثر ڈالتی ہے، اور ہم حلقے کو ان کے لیے سب سے دلچسپ اور محفوظ جگہ کیسے بنا سکتے ہیں۔"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "m2",
+   "order": 2,
+   "title": "Module 2: The Digital-Native Brain",
+   "titleUr": "ڈیجیٹل دور کا ذہن",
+   "meta": "8 lessons · about 4.5 min",
+   "lessons": [
+    {
+     "code": "GA2-01",
+     "title": "The Growing Brain",
+     "topic": "2.1",
+     "durationSec": 34.2,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "بچے کا دماغ ابھی بن رہا ہے۔ دماغ کا اگلا حصہ، جو خود پر قابو، صبر اور سوچ سمجھ کر فیصلہ کرنے کا ذمہ دار ہے، جوانی کے آخر تک مکمل ہوتا ہے۔ اس لیے جب بچہ غصے میں چیخ پڑے، یا گیم بند کرنے پر رو پڑے، تو یہ ہمیشہ بدتمیزی نہیں ہوتی۔ کبھی کبھی اس کے پاس ابھی وہ بریک ہی نہیں ہوتی جو بڑوں کے پاس ہے۔ مربی کا کام ہے کہ وہ بچے کے لیے وہ بریک بنے، اور آہستہ آہستہ اسے خود پر قابو رکھنا سکھائے۔"
+      }
+     ]
+    },
+    {
+     "code": "GA2-02",
+     "title": "Dopamine and the Reward Loop",
+     "topic": "2.2",
+     "durationSec": 33.9,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "ہمارے دماغ میں dopamine نام کا ایک کیمیکل ہے، جو کسی انعام کی امید پر خوشی اور جوش پیدا کرتا ہے۔ ہر like، ہر نیا level، ہر نئی ویڈیو، دماغ کو ایک چھوٹا سا انعام دیتی ہے۔ اور جب انعام غیر متوقع ہو، یعنی پتا نہ ہو کہ اگلی ویڈیو کیسی ہوگی، تو دماغ بار بار اسے ڈھونڈتا ہے۔ یہی وجہ ہے کہ بچے کہتے ہیں: بس ایک اور۔ یہ کمزوری نہیں، دماغ کا قدرتی ردعمل ہے، جسے ایپس بہت مہارت سے استعمال کرتی ہیں۔"
+      }
+     ]
+    },
+    {
+     "code": "GA2-03",
+     "title": "Short Videos, Short Attention?",
+     "topic": "2.3",
+     "durationSec": 34.2,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "بہت سے بچے روز سینکڑوں مختصر ویڈیوز دیکھتے ہیں، ہر ایک چند سیکنڈ کی۔ اس سے دماغ تیز رفتار تبدیلی کا عادی ہو جاتا ہے۔ پھر جب حلقے میں کوئی ایک ہی بات دیر تک ہو، تو بچہ بے چین ہو جاتا ہے۔ اس کا مطلب یہ نہیں کہ بچہ توجہ نہیں دے سکتا۔ جب کوئی چیز دلچسپ ہو، کہانی ہو، یا وہ خود کچھ کر رہا ہو، تو یہی بچہ پوری توجہ سے بیٹھتا ہے۔ ہمارا کام ہے کہ ہم ان کی توجہ کو جیتیں، اور آہستہ آہستہ اسے لمبا کرنا سکھائیں۔"
+      }
+     ]
+    },
+    {
+     "code": "GA2-04",
+     "title": "Boredom Is Not the Enemy",
+     "topic": "2.4",
+     "durationSec": 34.0,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "آج کے بچے ایک لمحے کی بوریت بھی برداشت نہیں کرتے، فوراً فون اٹھا لیتے ہیں۔ لیکن بوریت دراصل ایک نعمت ہے۔ جب ذہن خالی ہوتا ہے تو تخلیق جنم لیتی ہے، سوچ گہری ہوتی ہے، اور انسان اپنے رب کی نشانیوں پر غور کرتا ہے۔ حلقے میں کبھی کبھی بچوں کو خاموشی سے بیٹھ کر سوچنے کا وقت دیں۔ آسمان دیکھیں، کسی پتے پر غور کریں، یا آنکھیں بند کر کے اللہ کی ایک نعمت یاد کریں۔ یہ چھوٹی سی مشق بہت بڑی تربیت ہے۔"
+      }
+     ]
+    },
+    {
+     "code": "GA2-05",
+     "title": "Multitasking Myth",
+     "topic": "2.5",
+     "durationSec": 35.3,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "بچے ایک ساتھ گیم کھیلتے ہیں، ویڈیو چلتی ہے، اور ہوم ورک بھی ہو رہا ہوتا ہے۔ لگتا ہے وہ سب کچھ ایک ساتھ کر رہے ہیں۔ لیکن دماغ ایک وقت میں صحیح معنوں میں ایک ہی کام پر توجہ دیتا ہے۔ وہ کاموں کے درمیان چھلانگ لگاتا ہے، اور ہر چھلانگ میں تھوڑی توجہ ضائع ہوتی ہے۔ حلقے میں ایک وقت میں ایک کام رکھیں۔ تلاوت کے وقت صرف تلاوت، کہانی کے وقت صرف کہانی۔ یہ بچوں کو یکسوئی سکھاتا ہے، جو نماز میں خشوع کی بنیاد بھی ہے۔"
+      }
+     ]
+    },
+    {
+     "code": "GA2-06",
+     "title": "Sleep, Screens and Mood",
+     "topic": "2.6",
+     "durationSec": 39.7,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "بہت سے بچے رات دیر تک اسکرین دیکھتے ہیں۔ اسکرین کی روشنی اور دلچسپ مواد دماغ کو جاگتا رکھتا ہے، اور نیند کم ہو جاتی ہے۔ کم نیند والا بچہ اگلے دن چڑچڑا، بے چین اور غیر متوجہ ہوتا ہے۔ اگر آپ کے حلقے میں کوئی بچہ بار بار تھکا ہوا یا غصے میں نظر آئے، تو ڈانٹنے سے پہلے نرمی سے پوچھیں: کل رات کب سوئے تھے؟ اور والدین کو بھی مشورہ دیں کہ سونے سے پہلے اسکرین بند ہو۔ نبی ﷺ عشاء کے بعد جلد سونے کو پسند فرماتے تھے۔"
+      }
+     ]
+    },
+    {
+     "code": "GA2-07",
+     "title": "Real Play Builds Real Brains",
+     "topic": "2.7",
+     "durationSec": 33.0,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "بھاگنا، کودنا، مٹی سے کھیلنا، دوستوں کے ساتھ مل کر کچھ بنانا، یہ سب بچے کے دماغ اور جسم دونوں کو مضبوط کرتا ہے۔ اسکرین پر کھیل صرف آنکھوں اور انگلیوں کا ہوتا ہے، جبکہ اصل کھیل پورے وجود کا۔ اسی لیے نور سرکلز میں کھیل حلقے کا لازمی حصہ ہے۔ ایسے کھیل منتخب کریں جن میں حرکت ہو، ٹیم ورک ہو، اور ہنسی ہو۔ جب بچہ کھیل کر خوش ہوتا ہے، تو اس کا دل اگلی بات سننے کے لیے کھل جاتا ہے۔"
+      }
+     ]
+    },
+    {
+     "code": "GA2-08",
+     "title": "What This Means for Your Circle",
+     "topic": "2.8",
+     "durationSec": 33.0,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "تو اس ماڈیول سے ہم نے کیا سیکھا؟ بچے کا دماغ ابھی بن رہا ہے، اسکرین نے اسے تیز رفتار انعامات کا عادی بنا دیا ہے، اور اس کی توجہ جلد بٹ جاتی ہے۔ حلقے کے لیے تین باتیں یاد رکھیں: سرگرمی کو مختصر حصوں میں تقسیم کریں، ہر حصے میں حرکت یا سوال رکھیں، اور ایک وقت میں ایک کام کریں۔ اور سب سے اہم، بچے پر ناراض نہ ہوں۔ وہ اپنے زمانے کی پیداوار ہے، اور آپ اس کے لیے رحمت بن سکتے ہیں۔"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "m3",
+   "order": 3,
+   "title": "Module 3: Screens, Algorithms & Online Safety",
+   "titleUr": "اسکرین اور آن لائن حفاظت",
+   "meta": "8 lessons · about 4.5 min",
+   "lessons": [
+    {
+     "code": "GA3-01",
+     "title": "How Algorithms Choose for Children",
+     "topic": "3.1",
+     "durationSec": 35.8,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "جب بچہ کوئی ویڈیو دیکھتا ہے، تو ایپ نوٹ کرتی ہے کہ اس نے کتنی دیر دیکھی۔ پھر algorithm، یعنی ایک کمپیوٹر پروگرام، اسے ویسی ہی مزید ویڈیوز دکھاتا ہے۔ اس کا مقصد بچے کی بھلائی نہیں، بلکہ اسے زیادہ سے زیادہ دیر تک اسکرین پر روکنا ہے۔ اس لیے بچہ جو دیکھتا ہے، وہ ہمیشہ اس کا اپنا انتخاب نہیں ہوتا۔ بچوں کو یہ بات سادہ الفاظ میں سمجھائیں: فون تمہیں وہ دکھاتا ہے جو تمہیں روکے، وہ نہیں جو تمہارے لیے اچھا ہو۔ اب انتخاب تمہارا ہے۔"
+      }
+     ]
+    },
+    {
+     "code": "GA3-02",
+     "title": "Gaming: the Good and the Hooks",
+     "topic": "3.2",
+     "durationSec": 33.9,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "گیمز سب بری نہیں ہوتیں۔ کچھ گیمز سوچنا، منصوبہ بندی اور ٹیم ورک سکھاتی ہیں۔ لیکن بہت سی گیمز میں ایسے hooks ہوتے ہیں جو بچے کو روکے رکھتے ہیں: روزانہ کے انعامات، loot boxes، اور ایسی چیزیں جو پیسوں سے خریدی جاتی ہیں۔ کچھ گیمز میں تشدد اور غیر مناسب مواد بھی ہوتا ہے۔ حلقے میں گیمز کو برا بھلا نہ کہیں، بلکہ بچوں سے پوچھیں کہ وہ کیا کھیلتے ہیں اور کیوں۔ ان کی دنیا میں دلچسپی لیں گے تو وہ آپ کی بات بھی سنیں گے۔"
+      }
+     ]
+    },
+    {
+     "code": "GA3-03",
+     "title": "YouTube Kids Is Not a Babysitter",
+     "topic": "3.3",
+     "durationSec": 34.6,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "بہت سے گھروں میں بچے کو خاموش رکھنے کا سب سے آسان طریقہ ٹیبلٹ پکڑا دینا ہے۔ بچوں کی ایپس محفوظ لگتی ہیں، لیکن ان میں بھی کبھی کبھی ایسی ویڈیوز آ جاتی ہیں جو بچوں کے لیے مناسب نہیں۔ کوئی بھی فلٹر سو فیصد محفوظ نہیں ہوتا۔ والدین کو نرمی سے سمجھائیں کہ اسکرین نگرانی کے بغیر نہ دی جائے، اور جہاں ممکن ہو، بچے کے ساتھ بیٹھ کر دیکھا جائے۔ سب سے بہتر نگران ٹیکنالوجی نہیں، بلکہ ایک محبت کرنے والا بڑا ہے۔"
+      }
+     ]
+    },
+    {
+     "code": "GA3-04",
+     "title": "Online Strangers and Grooming Signs",
+     "topic": "3.4",
+     "durationSec": 37.0,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "افسوس کی بات ہے کہ کچھ لوگ گیمز اور چیٹ ایپس کے ذریعے بچوں سے دوستی کرتے ہیں تاکہ انہیں نقصان پہنچا سکیں۔ کچھ نشانیاں یاد رکھیں: کوئی آن لائن دوست بچے کو تحفے دے، اسے راز رکھنے کو کہے، اسے پرائیویٹ چیٹ پر بلائے، یا تصویریں مانگے۔ اگر بچہ اچانک فون چھپانے لگے، یا کسی نئے آن لائن دوست کا ذکر بار بار کرے، تو توجہ دیں۔ بچوں کو سکھائیں: جو بات کوئی تم سے راز رکھنے کو کہے، وہ سب سے پہلے اپنے والدین کو بتاؤ۔"
+      }
+     ]
+    },
+    {
+     "code": "GA3-05",
+     "title": "Cyberbullying",
+     "topic": "3.5",
+     "durationSec": 33.6,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "پہلے بدتمیزی اسکول کے میدان تک رہتی تھی، اب وہ بچے کے ساتھ گھر تک آ جاتی ہے، فون کے ذریعے۔ گروپ میں مذاق اڑانا، بری تصویریں بھیجنا، یا کسی کو جان بوجھ کر باہر رکھنا، یہ سب cyberbullying ہے۔ اس کا شکار بچہ اکثر خاموش رہتا ہے، اداس اور الگ تھلگ ہو جاتا ہے۔ حلقے میں سکھائیں کہ ایک مسلمان کی زبان اور ہاتھ سے دوسرے محفوظ رہتے ہیں، اور یہ بات اسکرین پر بھی لاگو ہوتی ہے۔ آن لائن بھی وہی کہو جو سامنے کہہ سکو۔"
+      }
+     ]
+    },
+    {
+     "code": "GA3-06",
+     "title": "Harmful Content: Staying Calm",
+     "topic": "3.6",
+     "durationSec": 32.1,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "کبھی کوئی بچہ حلقے میں کوئی ایسی بات کہہ دے جو اس نے آن لائن دیکھی ہو، اور وہ ہمیں چونکا دے۔ اس وقت سب سے اہم چیز ہے: پرسکون رہنا۔ اگر ہم گھبرا جائیں یا غصہ کریں، تو بچہ سمجھے گا کہ ایسی باتیں بڑوں کو نہیں بتانی چاہئیں۔ نرمی سے کہیں: اچھا ہوا تم نے بتایا، ہم اس پر بعد میں اکیلے میں بات کرتے ہیں۔ پھر بات کو آگے بڑھائیں، اور بعد میں والدین کو مناسب طریقے سے آگاہ کریں۔"
+      }
+     ]
+    },
+    {
+     "code": "GA3-07",
+     "title": "When a Child Tells You Something",
+     "topic": "3.7",
+     "durationSec": 34.0,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "اگر کوئی بچہ آپ کو بتائے کہ آن لائن یا کہیں اور اس کے ساتھ کچھ غلط ہوا، تو یہ اس کا آپ پر بہت بڑا اعتماد ہے۔ پوری توجہ سے سنیں، بیچ میں نہ ٹوکیں، اور اسے یقین دلائیں کہ اس نے بتا کر بہت اچھا کیا اور یہ اس کی غلطی نہیں۔ کوئی ایسا وعدہ نہ کریں کہ کسی کو نہیں بتائیں گے۔ پھر فوراً بچے کے والدین اور نور سرکلز ٹیم کو اطلاع دیں۔ خود تفتیش نہ کریں۔ آپ کا کام سننا، حفاظت کرنا اور صحیح لوگوں تک بات پہنچانا ہے۔"
+      }
+     ]
+    },
+    {
+     "code": "GA3-08",
+     "title": "Teaching Digital Adab",
+     "topic": "3.8",
+     "durationSec": 36.3,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "اسلام نے ہمیں ہر چیز کے آداب سکھائے ہیں، تو اسکرین کے بھی آداب ہیں۔ اللہ فرماتا ہے: بے شک کان، آنکھ اور دل، ان سب سے پوچھا جائے گا۔ بچوں کو سکھائیں کہ وہ جو دیکھتے ہیں، سنتے ہیں اور لکھتے ہیں، سب کا حساب ہے۔ کچھ آسان آداب: کھانے اور نماز کے وقت فون دور، کسی کی تصویر اجازت کے بغیر نہیں، آن لائن بھی سلام اور اچھی بات، اور سونے سے پہلے اسکرین بند۔ یہ آداب حلقے میں ایک مزیدار سرگرمی کے ذریعے سکھائیں۔"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "m4",
+   "order": 4,
+   "title": "Module 4: Identity, Belonging & Faith",
+   "titleUr": "پہچان، تعلق اور ایمان",
+   "meta": "8 lessons · about 4.5 min",
+   "lessons": [
+    {
+     "code": "GA4-01",
+     "title": "\"Who Am I?\" Comes Earlier Now",
+     "topic": "4.1",
+     "durationSec": 33.1,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "پہلے بچے نوجوانی میں جا کر سوچتے تھے کہ میں کون ہوں۔ اب یہ سوال بہت پہلے آ جاتا ہے، کیونکہ اسکرین انہیں ہر وقت دکھاتی ہے کہ دوسرے کیسے نظر آتے ہیں، کیا پہنتے ہیں، اور کیا سوچتے ہیں۔ نو دس سال کا بچہ بھی اپنی پہچان کے بارے میں فکرمند ہو سکتا ہے۔ حلقے میں بچوں کو یاد دلائیں کہ ان کی اصل پہچان یہ ہے: وہ اللہ کے بندے ہیں، اللہ کے پیارے ہیں، اور اللہ نے انہیں ایک خاص مقصد کے لیے پیدا کیا ہے۔"
+      }
+     ]
+    },
+    {
+     "code": "GA4-02",
+     "title": "Influencers as Role Models",
+     "topic": "4.2",
+     "durationSec": 35.7,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "آج بچوں کے ہیرو اکثر YouTubers، gamers اور influencers ہیں۔ بچے ان کی طرح بولتے ہیں، ان جیسے کپڑے پہنتے ہیں، اور ان کی باتیں دہراتے ہیں۔ انہیں برا کہنے سے بچہ دور ہو جائے گا۔ بہتر ہے پوچھیں: تمہیں اس میں کیا اچھا لگتا ہے؟ پھر ان خوبیوں کو پہچانیں، جیسے محنت، ہمت یا مزاح۔ اور آہستہ سے بتائیں کہ یہی خوبیاں انبیاء اور صحابہ میں کتنی خوبصورتی سے تھیں۔ مقصد ہیرو چھیننا نہیں، بلکہ بہتر ہیرو دکھانا ہے۔"
+      }
+     ]
+    },
+    {
+     "code": "GA4-03",
+     "title": "The Questioning Generation",
+     "topic": "4.3",
+     "durationSec": 31.8,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "Generation Alpha سوال کرنے والی نسل ہے۔ ان کے پاس ہر سوال کا جواب ڈھونڈنے کے لیے انٹرنیٹ ہے، اور وہ کسی بات کو صرف اس لیے نہیں مانتے کہ بڑے نے کہہ دی۔ وہ پوچھتے ہیں: کیوں؟ اور کیسے؟ یہ کوئی بدتمیزی نہیں۔ قرآن خود بار بار کہتا ہے: کیا تم غور نہیں کرتے؟ کیا تم عقل سے کام نہیں لیتے؟ ایک سوال کرنے والا بچہ ایک سوچنے والا مومن بن سکتا ہے، اگر اسے صحیح جواب اور محبت بھرا ماحول ملے۔"
+      }
+     ]
+    },
+    {
+     "code": "GA4-04",
+     "title": "Welcoming Hard Questions",
+     "topic": "4.4",
+     "durationSec": 31.9,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "کبھی کوئی بچہ پوچھے گا: اللہ کو کس نے بنایا؟ یا: اگر اللہ ہے تو برے کام کیوں ہوتے ہیں؟ ایسے سوال پر کبھی نہ کہیں: یہ سوال نہیں پوچھتے۔ اس سے بچہ سوال کرنا چھوڑ دے گا، لیکن سوال اس کے دل میں رہ جائے گا، اور جواب وہ کہیں اور ڈھونڈے گا۔ اس کے بجائے مسکرا کر کہیں: کتنا اچھا سوال ہے! پھر سادہ جواب دیں، اور اگر جواب نہ آتا ہو تو کہیں: میں اس کے بارے میں اپنے استاد سے پوچھ کر تمہیں اگلے ہفتے بتاؤں گا۔"
+      }
+     ]
+    },
+    {
+     "code": "GA4-05",
+     "title": "Answering with Love and Logic",
+     "topic": "4.5",
+     "durationSec": 38.6,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "بچوں کے سوالوں کا جواب دیتے وقت تین باتیں یاد رکھیں۔ پہلی، جواب ان کی عمر کے مطابق ہو: چھ سال کے بچے کو مثال چاہیے، بارہ سال کے بچے کو دلیل۔ دوسری، جواب مختصر اور واضح ہو۔ تیسری، جواب محبت سے بھرا ہو۔ مثال کے طور پر، کائنات کے نظام کی بات کریں تو کہیں: کیا یہ گھڑی خود بخود بن گئی؟ تو یہ پوری کائنات کیسے؟ دل اور دماغ دونوں کو مخاطب کریں۔ ایمان صرف معلومات نہیں، بلکہ اللہ سے تعلق کا نام ہے۔"
+      }
+     ]
+    },
+    {
+     "code": "GA4-06",
+     "title": "Belonging: Being Known by Name",
+     "topic": "4.6",
+     "durationSec": 32.3,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "Generation Alpha کے پاس سینکڑوں آن لائن followers ہو سکتے ہیں، لیکن اکثر انہیں کوئی سچ میں جانتا نہیں۔ نور سرکلز کی سب سے بڑی طاقت یہ ہے کہ ہر بچہ نام سے جانا جاتا ہے۔ ہر بچے کا نام لے کر سلام کریں، اس کی پچھلے ہفتے کی بات یاد رکھیں، اس کی کامیابی پر خوش ہوں۔ جب بچہ محسوس کرتا ہے کہ وہ اس حلقے کا حصہ ہے، تو وہ ہر ہفتے آنے کا انتظار کرتا ہے۔ تعلق، تربیت کا دروازہ ہے۔"
+      }
+     ]
+    },
+    {
+     "code": "GA4-07",
+     "title": "Muslim Identity with Confidence",
+     "topic": "4.7",
+     "durationSec": 37.0,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "بچے اسکرین پر ہر طرح کی ثقافت دیکھتے ہیں، اور کبھی کبھی اپنی مسلم پہچان پر شرمندگی محسوس کرتے ہیں۔ ہمارا کام انہیں فخر سے مسلمان بننا سکھانا ہے، تکبر سے نہیں، بلکہ اعتماد اور محبت سے۔ انہیں اسلامی تاریخ کے سائنسدان، معمار اور بہادر لوگ دکھائیں۔ انہیں بتائیں کہ نماز، سلام اور حیا خوبصورتی ہیں، پابندی نہیں۔ جب بچہ اپنے دین کو اپنی طاقت سمجھے گا، تو وہ دنیا کی ہر ثقافت کے درمیان بھی اپنی پہچان نہیں کھوئے گا۔"
+      }
+     ]
+    },
+    {
+     "code": "GA4-08",
+     "title": "Heroes Worth Following",
+     "topic": "4.8",
+     "durationSec": 37.1,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "بچوں کو ہیرو چاہئیں، اور ہمارے پاس دنیا کے سب سے بہترین ہیرو ہیں۔ نوجوان علی رضی اللہ عنہ کی بہادری، اسامہ بن زید رضی اللہ عنہ جو نوجوانی میں لشکر کے سالار بنے، یا ننھے عبداللہ بن عباس رضی اللہ عنہ جن سے نبی ﷺ نے فرمایا: اے بچے، اللہ کی حفاظت کرو، اللہ تمہاری حفاظت کرے گا۔ یہ کہانیاں اس طرح سنائیں کہ بچے خود کو ان کی جگہ تصور کریں۔ ایک اچھی کہانی، سو نصیحتوں سے زیادہ اثر رکھتی ہے۔"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "m5",
+   "order": 5,
+   "title": "Module 5: Emotions, Anxiety & Resilience",
+   "titleUr": "جذبات اور مضبوطی",
+   "meta": "8 lessons · about 5 min",
+   "lessons": [
+    {
+     "code": "GA5-01",
+     "title": "Big Feelings, Small Words",
+     "topic": "5.1",
+     "durationSec": 37.3,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "بچوں کے جذبات بہت بڑے ہوتے ہیں، لیکن انہیں بیان کرنے کے لیے الفاظ بہت کم۔ اس لیے جب وہ اداس، ڈرے ہوئے یا مایوس ہوتے ہیں، تو اکثر غصہ، ضد یا خاموشی کی شکل میں ظاہر ہوتا ہے۔ جو بچہ حلقے میں بار بار شرارت کرتا ہے، ہو سکتا ہے وہ دراصل توجہ یا تسلی مانگ رہا ہو۔ مربی کی نظر رویے کے پیچھے کی کہانی پر ہونی چاہیے۔ ہمیشہ خود سے پوچھیں: یہ بچہ مجھ سے کیا کہنا چاہ رہا ہے، جو وہ الفاظ میں نہیں کہہ پا رہا؟"
+      }
+     ]
+    },
+    {
+     "code": "GA5-02",
+     "title": "Naming Emotions",
+     "topic": "5.2",
+     "durationSec": 36.4,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "جب بچہ اپنے جذبات کو نام دے سکتا ہے، تو وہ انہیں قابو میں بھی رکھ سکتا ہے۔ حلقے میں بچوں کو جذبات کے الفاظ سکھائیں: خوشی، غصہ، ڈر، شرمندگی، حسد، اداسی۔ جب کوئی بچہ پریشان ہو تو کہیں: لگتا ہے تم بہت ناراض ہو، کیا ایسا ہے؟ اس سے بچہ محسوس کرتا ہے کہ اسے سمجھا گیا ہے۔ آپ انبیاء کی کہانیوں سے بھی مثال دے سکتے ہیں، جیسے یعقوب علیہ السلام کا غم، اور ان کا صبر جمیل۔"
+      }
+     ]
+    },
+    {
+     "code": "GA5-03",
+     "title": "Anxiety in Children",
+     "topic": "5.3",
+     "durationSec": 37.7,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "آج کے بہت سے بچے فکر اور بے چینی میں مبتلا ہیں: امتحان کا خوف، دوستوں میں قبول نہ ہونے کا ڈر، خبروں کی پریشانیاں جو اسکرین سے ان تک پہنچتی ہیں۔ کچھ نشانیاں: پیٹ میں درد کی بار بار شکایت، حلقے میں آنے سے گھبرانا، بہت زیادہ خاموشی، یا ہر بات پر رونا۔ ایسے بچے پر دباؤ نہ ڈالیں۔ اسے آہستہ آہستہ شامل کریں، چھوٹی ذمہ داریاں دیں، اور یاد دلائیں کہ اللہ ہمیشہ ساتھ ہے۔ اگر بات زیادہ ہو تو والدین سے بات کریں۔"
+      }
+     ]
+    },
+    {
+     "code": "GA5-04",
+     "title": "Comparison and Self-Worth",
+     "topic": "5.4",
+     "durationSec": 36.6,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "اسکرین پر سب کی زندگی خوبصورت نظر آتی ہے: بہترین کھلونے، بڑے گھر، مزیدار سفر۔ بچہ اپنا موازنہ ان سے کرتا ہے اور سوچتا ہے کہ وہ کم ہے۔ حلقے میں بچوں کو سکھائیں کہ اللہ کے ہاں عزت کا معیار تقویٰ ہے، نہ کہ چیزیں۔ ہر بچے کی کوئی خاص خوبی تلاش کریں اور اسے سب کے سامنے سراہیں۔ شکر کی مشق کروائیں: آج اللہ کی تین نعمتیں جو تمہارے پاس ہیں۔ شکر کرنے والا دل موازنے کی آگ سے محفوظ رہتا ہے۔"
+      }
+     ]
+    },
+    {
+     "code": "GA5-05",
+     "title": "Building Resilience",
+     "topic": "5.5",
+     "durationSec": 33.6,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "Resilience کا مطلب ہے گر کر دوبارہ اٹھنا۔ آج کے بچوں کے لیے یہ مشکل ہے، کیونکہ اسکرین پر سب کچھ فوراً مل جاتا ہے، اور ہر مشکل کا حل ایک کلک پر ہے۔ حلقے میں بچوں کو ایسی سرگرمیاں دیں جن میں تھوڑی محنت اور صبر لگے، جیسے کوئی سورۃ یاد کرنا یا ٹیم کے ساتھ کوئی پہیلی حل کرنا۔ جب وہ مشکل کے بعد کامیاب ہوں، تو انہیں احساس دلائیں: دیکھا، تم یہ کر سکتے ہو! اللہ کسی جان پر اس کی طاقت سے زیادہ بوجھ نہیں ڈالتا۔"
+      }
+     ]
+    },
+    {
+     "code": "GA5-06",
+     "title": "Mistakes Are Teachers",
+     "topic": "5.6",
+     "durationSec": 34.7,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "بہت سے بچے غلطی کرنے سے اتنا ڈرتے ہیں کہ کوشش ہی نہیں کرتے۔ حلقے کو ایسی جگہ بنائیں جہاں غلطی کرنا ٹھیک ہو۔ جب کوئی بچہ تلاوت میں غلطی کرے، تو ہنسی نہیں، حوصلہ افزائی ہو۔ آپ خود بھی کبھی اپنی غلطی مانیں، اور کہیں: مجھ سے غلطی ہوئی، میں اسے ٹھیک کرتا ہوں۔ بچوں کو بتائیں کہ آدم علیہ السلام سے بھی غلطی ہوئی، اور انہوں نے توبہ کی۔ غلطی سے سیکھنا، اور اللہ کی طرف لوٹنا، یہ ایک مومن کی پہچان ہے۔"
+      }
+     ]
+    },
+    {
+     "code": "GA5-07",
+     "title": "Du'a as Emotional Anchor",
+     "topic": "5.7",
+     "durationSec": 38.1,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "جب بچہ پریشان ہو، تو اسے سب سے مضبوط سہارا سکھائیں: دعا۔ انہیں بتائیں کہ وہ اپنی زبان میں، اپنے الفاظ میں، کسی بھی وقت اللہ سے بات کر سکتے ہیں۔ حلقے کے آخر میں دعا کا وقت رکھیں، جہاں ہر بچہ اپنی ایک خواہش یا فکر اللہ کے سامنے رکھے۔ مسنون دعائیں بھی سکھائیں، جیسے حسبنا اللہ ونعم الوکیل۔ جب بچہ سیکھ لیتا ہے کہ اس کا رب اسے ہر وقت سنتا ہے، تو اسے ایک ایسا سکون ملتا ہے جو کوئی اسکرین نہیں دے سکتی۔"
+      }
+     ]
+    },
+    {
+     "code": "GA5-08",
+     "title": "When to Involve Parents and Specialists",
+     "topic": "5.8",
+     "durationSec": 35.5,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "مربی کا کردار بہت اہم ہے، لیکن ہم ڈاکٹر یا ماہرِ نفسیات نہیں۔ اگر کسی بچے میں لمبے عرصے تک شدید اداسی، خود کو نقصان پہنچانے کی باتیں، کھانا یا سونا چھوڑ دینا، یا اچانک بڑی تبدیلی نظر آئے، تو فوراً بچے کے والدین اور نور سرکلز ٹیم کو بتائیں۔ والدین سے بات کرتے وقت الزام نہ دیں، بلکہ فکر اور محبت سے بات کریں۔ ضرورت ہو تو ماہر سے رابطے کا مشورہ دیں۔ صحیح وقت پر مدد مانگنا بھی تربیت کا حصہ ہے۔"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "m6",
+   "order": 6,
+   "title": "Module 6: Teaching Gen Alpha in the Circle",
+   "titleUr": "حلقے میں تدریس",
+   "meta": "8 lessons · about 4.5 min",
+   "lessons": [
+    {
+     "code": "GA6-01",
+     "title": "The 7-Minute Rule",
+     "topic": "6.1",
+     "durationSec": 35.4,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "Generation Alpha کے ساتھ ایک اصول یاد رکھیں: ہر سات سے دس منٹ میں سرگرمی بدل دیں۔ ڈھائی گھنٹے کا حلقہ ایک لمبا لیکچر نہیں، بلکہ چھوٹے چھوٹے حصوں کا مجموعہ ہونا چاہیے۔ تلاوت، پھر ایک کہانی، پھر کھیل، پھر ایک سوال، پھر کوئی سرگرمی، پھر دعا۔ ہر تبدیلی بچوں کی توجہ کو دوبارہ تازہ کر دیتی ہے۔ حلقے سے پہلے اپنا plan بنائیں اور ہر حصے کا وقت لکھ لیں۔ یہ چھوٹی سی منصوبہ بندی پورے حلقے کا ماحول بدل دیتی ہے۔"
+      }
+     ]
+    },
+    {
+     "code": "GA6-02",
+     "title": "Move to Learn",
+     "topic": "6.2",
+     "durationSec": 34.7,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "بچے بیٹھ کر نہیں، حرکت کر کے سیکھتے ہیں۔ ان کے جسم کو بھی سیکھنے میں شامل کریں۔ جب انبیاء کی کہانی سنائیں، تو بچوں سے کہیں کہ وہ اسے ایکٹ کریں۔ جب کوئی دعا سکھائیں، تو اس کے ساتھ اشارے بنائیں۔ سوال پوچھیں اور کہیں: جو متفق ہو وہ کھڑا ہو جائے۔ تھوڑی سی حرکت دماغ کو جگا دیتی ہے اور بات یاد رہ جاتی ہے۔ ایک خاموش اور ساکن حلقہ ضروری نہیں کہ اچھا حلقہ ہو۔ زندہ حلقہ وہ ہے جہاں بچے مشغول ہوں۔"
+      }
+     ]
+    },
+    {
+     "code": "GA6-03",
+     "title": "Story Beats Lecture",
+     "topic": "6.3",
+     "durationSec": 33.4,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "قرآن کا ایک بڑا حصہ کہانیوں پر مشتمل ہے، اور اللہ نے فرمایا: ہم آپ کو بہترین قصہ سناتے ہیں۔ کہانی بچے کے دل میں اترتی ہے، جبکہ لیکچر اکثر کانوں سے ٹکرا کر لوٹ جاتا ہے۔ کہانی سناتے وقت آواز کا اتار چڑھاؤ رکھیں، چہرے کے تاثرات استعمال کریں، اور بیچ میں رک کر پوچھیں: تمہارے خیال میں اب کیا ہوا ہوگا؟ کہانی کے آخر میں نصیحت خود نہ بتائیں، بلکہ بچوں سے پوچھیں کہ انہوں نے کیا سیکھا۔"
+      }
+     ]
+    },
+    {
+     "code": "GA6-04",
+     "title": "Questions over Answers",
+     "topic": "6.4",
+     "durationSec": 36.7,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "نبی کریم ﷺ اکثر صحابہ کو سکھانے سے پہلے سوال کرتے تھے، جیسے: کیا تم جانتے ہو مفلس کون ہے؟ سوال دماغ کو جگاتا ہے اور جواب کی طلب پیدا کرتا ہے۔ Generation Alpha سوال کرنے والی نسل ہے، تو اسی طاقت کو استعمال کریں۔ ہر سبق کو ایک دلچسپ سوال سے شروع کریں۔ بچوں کے جوابات کو سراہیں، چاہے وہ غلط ہوں۔ اور کوشش کریں کہ آپ کم بولیں اور بچے زیادہ۔ جو بات بچہ خود دریافت کرتا ہے، وہ اسے کبھی نہیں بھولتا۔"
+      }
+     ]
+    },
+    {
+     "code": "GA6-05",
+     "title": "Give Them Choices",
+     "topic": "6.5",
+     "durationSec": 35.7,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "آج کے بچے ہر چیز میں انتخاب کے عادی ہیں: کون سی ویڈیو، کون سا گیم، کون سا رنگ۔ جب انہیں کوئی انتخاب نہیں ملتا، تو وہ مزاحمت کرتے ہیں۔ حلقے میں چھوٹے چھوٹے انتخاب دیں: آج پہلے کہانی سنیں یا کھیل کھیلیں؟ تم یہ سرگرمی اکیلے کرو گے یا دوست کے ساتھ؟ اپنا ہفتہ وار وعدہ خود چنو۔ انتخاب دینے سے بچہ محسوس کرتا ہے کہ اس کی رائے کی قدر ہے، اور وہ ذمہ داری بھی زیادہ لیتا ہے۔ آپ حدود طے کریں، اور ان کے اندر آزادی دیں۔"
+      }
+     ]
+    },
+    {
+     "code": "GA6-06",
+     "title": "Visual and Hands-On",
+     "topic": "6.6",
+     "durationSec": 33.0,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "Generation Alpha تصویروں کی نسل ہے۔ صرف الفاظ کافی نہیں، انہیں دیکھنے اور چھونے کو کچھ چاہیے۔ سورۃ کا مطلب سمجھاتے وقت تصویر یا خاکہ بنائیں۔ کہانی کے لیے سادہ پروپس استعمال کریں۔ بچوں سے کچھ بنوائیں: ایک دعا کارڈ، نیکیوں کا درخت، یا کوئی چارٹ۔ جو چیز بچہ اپنے ہاتھ سے بناتا ہے، وہ اسے گھر لے جاتا ہے اور بار بار دیکھتا ہے۔ ایک سادہ کاغذ اور رنگ بھی ایک سبق کو یادگار بنا سکتے ہیں۔"
+      }
+     ]
+    },
+    {
+     "code": "GA6-07",
+     "title": "Gamify with Wisdom",
+     "topic": "6.7",
+     "durationSec": 34.5,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "بچے گیمز کی زبان سمجھتے ہیں: points، levels، badges۔ ہم اس زبان کو نیکی کے لیے استعمال کر سکتے ہیں۔ مثلاً سورۃ یاد کرنے پر ستارہ، ٹیم کوئز، یا نیکیوں کا چارٹ جس میں ہر ہفتے رنگ بھرا جائے۔ لیکن احتیاط کریں: مقصد صرف انعام نہ بن جائے۔ بار بار یاد دلائیں کہ اصل انعام اللہ کی رضا ہے۔ اور مقابلہ ایسا ہو کہ کوئی بچہ ہمیشہ ہارنے والا نہ رہے۔ ٹیم کے مقابلے رکھیں، اور ہر بچے کی محنت کو سراہیں۔"
+      }
+     ]
+    },
+    {
+     "code": "GA6-08",
+     "title": "The Weekly Pledge that Sticks",
+     "topic": "6.8",
+     "durationSec": 32.4,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "نور سرکلز میں ہر بچہ ہفتے کے لیے ایک چھوٹا سا وعدہ لے کر جاتا ہے۔ Generation Alpha کے لیے یہ وعدہ واضح، چھوٹا اور ممکن ہونا چاہیے۔ اچھا بنوں گا کے بجائے کہیں: اس ہفتے روز امی کو سلام کر کے اسکول جاؤں گا۔ وعدے کو بچہ خود چنے، اسے کارڈ پر لکھے، اور گھر میں کسی نظر آنے والی جگہ لگائے۔ اگلے ہفتے سب سے پہلے پوچھیں: وعدہ کیسا رہا؟ کامیابی پر خوشی منائیں، اور ناکامی پر حوصلہ دیں۔"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "m7",
+   "order": 7,
+   "title": "Module 7: Connection Before Correction",
+   "titleUr": "اصلاح سے پہلے تعلق",
+   "meta": "7 lessons · about 4 min",
+   "lessons": [
+    {
+     "code": "GA7-01",
+     "title": "The Prophetic Model with Children",
+     "topic": "7.1",
+     "durationSec": 33.3,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "نبی کریم ﷺ بچوں کے ساتھ کیسے تھے؟ وہ بچوں کو سلام کرتے، ان کے ساتھ کھیلتے، انہیں گود میں اٹھاتے، اور ان کے سروں پر ہاتھ پھیرتے۔ ایک بار آپ ﷺ سجدے میں تھے اور نواسے حسن یا حسین رضی اللہ عنہما پیٹھ پر سوار ہو گئے، تو آپ نے سجدہ لمبا کر دیا تاکہ بچے کا کھیل نہ ٹوٹے۔ یہ ہمارا معیار ہے۔ Generation Alpha کو بھی اسی نرمی، اسی محبت اور اسی صبر کی ضرورت ہے۔"
+      }
+     ]
+    },
+    {
+     "code": "GA7-02",
+     "title": "Mercy Is the Method",
+     "topic": "7.2",
+     "durationSec": 36.2,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "نبی کریم ﷺ نے فرمایا: جو ہمارے چھوٹوں پر رحم نہ کرے، وہ ہم میں سے نہیں۔ ایک بار آپ ﷺ نے اپنے نواسے کو چوما تو ایک شخص نے کہا: میرے دس بچے ہیں، میں نے کبھی کسی کو نہیں چوما۔ آپ ﷺ نے فرمایا: جو رحم نہیں کرتا، اس پر رحم نہیں کیا جاتا۔ تربیت میں رحمت کوئی اضافی چیز نہیں، بلکہ یہی اصل طریقہ ہے۔ بچہ پہلے آپ سے محبت کرتا ہے، پھر آپ کی بات سے۔"
+      }
+     ]
+    },
+    {
+     "code": "GA7-03",
+     "title": "Correcting Without Shaming",
+     "topic": "7.3",
+     "durationSec": 35.5,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "Generation Alpha کے بچے شرمندگی کے بارے میں بہت حساس ہیں، کیونکہ ان کی دنیا میں ہر غلطی کا مذاق بن سکتا ہے۔ اس لیے کسی بچے کی اصلاح کبھی سب کے سامنے نہ کریں۔ اسے الگ بلا کر نرمی سے بات کریں۔ بچے پر نہیں، اس کے عمل پر بات کریں: تم برے ہو نہیں، بلکہ یہ کام ٹھیک نہیں تھا۔ اور ساتھ یہ بھی بتائیں کہ آپ کو اس پر بھروسہ ہے۔ نبی ﷺ بھی اکثر فرماتے: لوگوں کو کیا ہو گیا ہے، بغیر نام لیے۔"
+      }
+     ]
+    },
+    {
+     "code": "GA7-04",
+     "title": "Clear, Kind Boundaries",
+     "topic": "7.4",
+     "durationSec": 34.4,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "محبت کا مطلب یہ نہیں کہ کوئی اصول نہ ہو۔ بچوں کو حدود کی ضرورت ہوتی ہے، کیونکہ اس سے انہیں تحفظ محسوس ہوتا ہے۔ حلقے کے پہلے دن ہی بچوں کے ساتھ مل کر چند آسان اصول بنائیں، جیسے: ایک وقت میں ایک بولے گا، فون باہر رہے گا، ہم ایک دوسرے کا مذاق نہیں اڑائیں گے۔ اصول کم ہوں، واضح ہوں، اور سب پر یکساں لاگو ہوں۔ جب اصول ٹوٹے تو غصہ نہیں، بلکہ پرسکون انداز میں یاد دہانی کافی ہے۔"
+      }
+     ]
+    },
+    {
+     "code": "GA7-05",
+     "title": "Praise Effort, Not Just Results",
+     "topic": "7.5",
+     "durationSec": 34.7,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "اگر ہم صرف نتیجے کی تعریف کریں، جیسے تم بہت ذہین ہو، تو بچہ مشکل کام سے ڈرنے لگتا ہے کہ کہیں اس کی ذہانت پر سوال نہ اٹھے۔ لیکن جب ہم محنت کی تعریف کریں، جیسے تم نے بہت کوشش کی، تو بچہ اور کوشش کرنا سیکھتا ہے۔ تعریف مخصوص ہو: صرف شاباش نہیں، بلکہ مجھے اچھا لگا کہ تم نے اپنے دوست کی مدد کی۔ سچائی، صبر، اور بہتری کی تعریف کریں۔ اللہ بھی ہماری نیت اور کوشش دیکھتا ہے۔"
+      }
+     ]
+    },
+    {
+     "code": "GA7-06",
+     "title": "Handling Disruption Calmly",
+     "topic": "7.6",
+     "durationSec": 33.4,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "ہر حلقے میں کوئی نہ کوئی بچہ شرارت کرے گا۔ اس وقت آپ کا ردعمل پورے حلقے کا ماحول طے کرتا ہے۔ آواز اونچی نہ کریں۔ پہلے قریب جا کر آنکھوں سے اشارہ کریں یا نرمی سے نام لیں۔ پھر بچے کو کوئی ذمہ داری دے دیں، جیسے کتاب پکڑنا یا گیم شروع کرنا۔ اکثر شرارتی بچہ توجہ کا بھوکا ہوتا ہے، اسے مثبت توجہ دیں۔ اگر بات نہ بنے تو بعد میں اکیلے میں بات کریں۔ آپ کا پرسکون رہنا، بچے کے لیے سب سے بڑا سبق ہے۔"
+      }
+     ]
+    },
+    {
+     "code": "GA7-07",
+     "title": "Love and Hope, Never Fear",
+     "topic": "7.7",
+     "durationSec": 36.5,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "نور سرکلز کا اصول ہے: تربیت محبت اور امید سے، کبھی خوف سے نہیں۔ نبی کریم ﷺ نے فرمایا: آسانی پیدا کرو، مشکل نہیں، خوشخبری دو، نفرت نہ پھیلاؤ۔ جب ہم بچوں کو صرف جہنم سے ڈراتے ہیں، تو وہ دین سے دور ہو سکتے ہیں۔ لیکن جب ہم انہیں اللہ کی محبت، اس کی رحمت اور جنت کی خوشخبری سناتے ہیں، تو وہ دل سے اللہ کی طرف بڑھتے ہیں۔ Generation Alpha کے دل جیتنے کا راستہ محبت ہے۔"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "m8",
+   "order": 8,
+   "title": "Module 8: Parents, Partnership & the Murabbi as Role Model",
+   "titleUr": "والدین اور مربی بطور نمونہ",
+   "meta": "6 lessons · about 3.5 min",
+   "lessons": [
+    {
+     "code": "GA8-01",
+     "title": "Parents Are the First Murabbi",
+     "topic": "8.1",
+     "durationSec": 35.6,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "نبی کریم ﷺ نے فرمایا: تم میں سے ہر ایک نگہبان ہے، اور ہر ایک سے اس کی رعیت کے بارے میں پوچھا جائے گا۔ بچے کا پہلا مربی اس کا گھر ہے۔ ہم ہفتے میں ایک بار ملتے ہیں، والدین ہر روز۔ اس لیے حلقے کی تربیت تبھی مضبوط ہوگی جب گھر میں بھی وہی پیغام دہرایا جائے۔ والدین کو اپنا ساتھی سمجھیں، مقابل نہیں۔ ہر ہفتے کی سرگرمی اور بچے کی ترقی ان کے ساتھ فیملی پیج کے ذریعے شیئر کریں۔"
+      }
+     ]
+    },
+    {
+     "code": "GA8-02",
+     "title": "Talking to Parents about Screens",
+     "topic": "8.2",
+     "durationSec": 33.2,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "بہت سے والدین اسکرین کے بارے میں فکرمند بھی ہیں اور تھکے ہوئے بھی۔ ان سے بات کرتے وقت الزام نہ دیں، جیسے آپ بچے کو فون کیوں دیتے ہیں؟ بلکہ ہمدردی سے بات کریں: میں جانتا ہوں یہ مشکل ہے، آئیے مل کر کوئی چھوٹا قدم سوچتے ہیں۔ انہیں بتائیں کہ آپ نے حلقے میں بچے کی کون سی خوبی دیکھی۔ پھر ایک عملی مشورہ دیں۔ والدین تب سنتے ہیں جب انہیں لگتا ہے کہ آپ ان کے بچے سے محبت کرتے ہیں۔"
+      }
+     ]
+    },
+    {
+     "code": "GA8-03",
+     "title": "A Family Media Plan",
+     "topic": "8.3",
+     "durationSec": 33.7,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "والدین کو ایک سادہ family media plan بنانے میں مدد دیں۔ اس میں چند باتیں طے ہوں: کون سے اوقات میں اسکرین نہیں ہوگی، جیسے کھانے، نماز اور سونے سے پہلے۔ گھر کے کون سے حصے اسکرین سے پاک ہوں گے، جیسے بیڈروم۔ کون سی ایپس اور گیمز ٹھیک ہیں۔ اور اسکرین کے بدلے کیا کریں گے، جیسے کھیل، کتاب یا خاندان کے ساتھ وقت۔ سب سے اہم بات: یہ اصول پورے گھر کے لیے ہوں، صرف بچوں کے لیے نہیں۔"
+      }
+     ]
+    },
+    {
+     "code": "GA8-04",
+     "title": "Weekly Home Activity",
+     "topic": "8.4",
+     "durationSec": 31.1,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "نور سرکلز میں ہر ہفتے ایک home activity ہوتی ہے جو بچہ گھر والوں کے ساتھ کرتا ہے۔ Generation Alpha کے لیے اسے ایسا بنائیں جو اسکرین کے بجائے خاندان کو جوڑے: دادی سے ان کے بچپن کی کہانی سننا، ابو کے ساتھ مل کر کسی ہمسائے کی مدد کرنا، یا گھر والوں کے ساتھ ایک دعا یاد کرنا۔ سرگرمی آسان ہو، دس پندرہ منٹ کی ہو، اور اس کا کوئی نتیجہ اگلے حلقے میں شیئر کیا جائے۔ اس طرح حلقہ گھر تک پہنچتا ہے۔"
+      }
+     ]
+    },
+    {
+     "code": "GA8-05",
+     "title": "Your Own Screen Habits",
+     "topic": "8.5",
+     "durationSec": 36.2,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "بچے ہماری باتوں سے کم، ہمارے عمل سے زیادہ سیکھتے ہیں۔ اگر ہم حلقے میں بار بار فون دیکھیں، تو اسکرین کے بارے میں ہماری ہر نصیحت بے اثر ہو جائے گی۔ حلقے کے دوران اپنا فون silent کر کے دور رکھیں۔ بچوں سے بات کرتے وقت پوری توجہ دیں، آنکھوں میں دیکھ کر۔ اور اپنی ذاتی زندگی میں بھی سوچیں: میں اپنا وقت کیسے گزارتا ہوں؟ اللہ فرماتا ہے: اپنے آپ کو اور اپنے گھر والوں کو آگ سے بچاؤ۔ تربیت خود سے شروع ہوتی ہے۔"
+      }
+     ]
+    },
+    {
+     "code": "GA8-06",
+     "title": "The Murabbi Gen Alpha Needs",
+     "topic": "8.6",
+     "durationSec": 35.5,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "اس تربیت کے آخر میں ایک بات یاد رکھیں۔ Generation Alpha کے پاس معلومات کی کمی نہیں، ان کے پاس ہر سوال کا جواب ایک کلک پر ہے۔ ان کے پاس جس چیز کی کمی ہے، وہ ہے ایک ایسا انسان جو انہیں سنے، انہیں سمجھے، اور انہیں اللہ سے جوڑے۔ آپ وہ انسان ہیں۔ آپ کی مسکراہٹ، آپ کا صبر، اور آپ کی محبت، کسی بھی اسکرین سے زیادہ طاقتور ہے۔ اللہ آپ کی کوششوں میں برکت دے، اور ہر محلے میں روشنی کا حلقہ بنائے۔ آمین۔"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
