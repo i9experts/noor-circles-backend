@@ -1,0 +1,442 @@
+{
+ "key": "generation-alpha",
+ "title": "Generation Alpha: Understanding Today’s Children",
+ "titleUr": "جنریشن الفا: آج کے بچوں کو سمجھنا",
+ "summary": "60 short audio lessons on the children growing up today: screens and the growing brain, safety online, identity and hard questions, feelings, how they learn, tarbiyah with mercy, and working with parents.",
+ "summaryUr": "آج کے بچوں کو سمجھنے کے لیے 60 مختصر آڈیو اسباق: اسکرینیں اور بڑھتا ذہن، آن لائن حفاظت، شناخت اور مشکل سوالات، جذبات، سیکھنے کے طریقے، رحمت کے ساتھ تربیت، اور والدین کے ساتھ مل کر کام۔",
+ "category": "Understanding children",
+ "sections": [
+  {
+   "key": "m1",
+   "order": 1,
+   "title": "Module 1: Meet Generation Alpha",
+   "titleUr": "جنریشن الفا سے ملیے",
+   "meta": "7 lessons",
+   "lessons": [
+    {
+     "code": "GA1-01",
+     "title": "Meet Generation Alpha",
+     "topic": "1.1",
+     "durationSec": 40.8
+    },
+    {
+     "code": "GA1-02",
+     "title": "Born with a Touchscreen",
+     "topic": "1.2",
+     "durationSec": 37.1
+    },
+    {
+     "code": "GA1-03",
+     "title": "Generations at a Glance",
+     "topic": "1.3",
+     "durationSec": 37.1
+    },
+    {
+     "code": "GA1-04",
+     "title": "Growing Up in Pakistan Today",
+     "topic": "1.4",
+     "durationSec": 39.0
+    },
+    {
+     "code": "GA1-05",
+     "title": "Not Better, Not Worse, Different",
+     "topic": "1.5",
+     "durationSec": 34.2
+    },
+    {
+     "code": "GA1-06",
+     "title": "What Never Changes: the Fitrah",
+     "topic": "1.6",
+     "durationSec": 36.7
+    },
+    {
+     "code": "GA1-07",
+     "title": "Why This Matters for a Murabbi",
+     "topic": "1.7",
+     "durationSec": 33.7
+    }
+   ]
+  },
+  {
+   "key": "m2",
+   "order": 2,
+   "title": "Module 2: The Growing Brain and Screens",
+   "titleUr": "بڑھتا ذہن اور اسکرینیں",
+   "meta": "8 lessons",
+   "lessons": [
+    {
+     "code": "GA2-01",
+     "title": "The Growing Brain",
+     "topic": "2.1",
+     "durationSec": 34.3
+    },
+    {
+     "code": "GA2-02",
+     "title": "Dopamine and the Reward Loop",
+     "topic": "2.2",
+     "durationSec": 33.9
+    },
+    {
+     "code": "GA2-03",
+     "title": "Short Videos, Short Attention",
+     "topic": "2.3",
+     "durationSec": 34.2
+    },
+    {
+     "code": "GA2-04",
+     "title": "Boredom Is Not the Enemy",
+     "topic": "2.4",
+     "durationSec": 34.1
+    },
+    {
+     "code": "GA2-05",
+     "title": "The Multitasking Myth",
+     "topic": "2.5",
+     "durationSec": 35.3
+    },
+    {
+     "code": "GA2-06",
+     "title": "Sleep, Screens and Mood",
+     "topic": "2.6",
+     "durationSec": 39.7
+    },
+    {
+     "code": "GA2-07",
+     "title": "Real Play Builds Real Brains",
+     "topic": "2.7",
+     "durationSec": 33.0
+    },
+    {
+     "code": "GA2-08",
+     "title": "What This Means for Your Circle",
+     "topic": "2.8",
+     "durationSec": 33.1
+    }
+   ]
+  },
+  {
+   "key": "m3",
+   "order": 3,
+   "title": "Module 3: Safe in the Digital World",
+   "titleUr": "ڈیجیٹل دنیا میں حفاظت",
+   "meta": "8 lessons",
+   "lessons": [
+    {
+     "code": "GA3-01",
+     "title": "How Algorithms Choose for Children",
+     "topic": "3.1",
+     "durationSec": 35.8
+    },
+    {
+     "code": "GA3-02",
+     "title": "Gaming: the Good and the Hooks",
+     "topic": "3.2",
+     "durationSec": 33.9
+    },
+    {
+     "code": "GA3-03",
+     "title": "YouTube Kids Is Not a Babysitter",
+     "topic": "3.3",
+     "durationSec": 34.6
+    },
+    {
+     "code": "GA3-04",
+     "title": "Online Strangers and Grooming Signs",
+     "topic": "3.4",
+     "durationSec": 37.0
+    },
+    {
+     "code": "GA3-05",
+     "title": "Cyberbullying",
+     "topic": "3.5",
+     "durationSec": 33.7
+    },
+    {
+     "code": "GA3-06",
+     "title": "Harmful Content: Staying Calm",
+     "topic": "3.6",
+     "durationSec": 32.1
+    },
+    {
+     "code": "GA3-07",
+     "title": "When a Child Tells You Something",
+     "topic": "3.7",
+     "durationSec": 34.0
+    },
+    {
+     "code": "GA3-08",
+     "title": "Teaching Digital Adab",
+     "topic": "3.8",
+     "durationSec": 36.3
+    }
+   ]
+  },
+  {
+   "key": "m4",
+   "order": 4,
+   "title": "Module 4: Identity, Questions and Belonging",
+   "titleUr": "شناخت، سوالات اور اپنائیت",
+   "meta": "8 lessons",
+   "lessons": [
+    {
+     "code": "GA4-01",
+     "title": "“Who Am I?” Comes Earlier Now",
+     "topic": "4.1",
+     "durationSec": 33.1
+    },
+    {
+     "code": "GA4-02",
+     "title": "Influencers as Role Models",
+     "topic": "4.2",
+     "durationSec": 35.8
+    },
+    {
+     "code": "GA4-03",
+     "title": "The Questioning Generation",
+     "topic": "4.3",
+     "durationSec": 31.8
+    },
+    {
+     "code": "GA4-04",
+     "title": "Welcoming Hard Questions",
+     "topic": "4.4",
+     "durationSec": 32.0
+    },
+    {
+     "code": "GA4-05",
+     "title": "Answering with Love and Logic",
+     "topic": "4.5",
+     "durationSec": 38.6
+    },
+    {
+     "code": "GA4-06",
+     "title": "Belonging: Being Known by Name",
+     "topic": "4.6",
+     "durationSec": 32.4
+    },
+    {
+     "code": "GA4-07",
+     "title": "Muslim Identity with Confidence",
+     "topic": "4.7",
+     "durationSec": 37.0
+    },
+    {
+     "code": "GA4-08",
+     "title": "Heroes Worth Following",
+     "topic": "4.8",
+     "durationSec": 37.1
+    }
+   ]
+  },
+  {
+   "key": "m5",
+   "order": 5,
+   "title": "Module 5: Feelings and Resilience",
+   "titleUr": "جذبات اور مضبوطی",
+   "meta": "8 lessons",
+   "lessons": [
+    {
+     "code": "GA5-01",
+     "title": "Big Feelings, Small Words",
+     "topic": "5.1",
+     "durationSec": 37.3
+    },
+    {
+     "code": "GA5-02",
+     "title": "Naming Emotions",
+     "topic": "5.2",
+     "durationSec": 36.5
+    },
+    {
+     "code": "GA5-03",
+     "title": "Anxiety in Children",
+     "topic": "5.3",
+     "durationSec": 37.7
+    },
+    {
+     "code": "GA5-04",
+     "title": "Comparison and Self-Worth",
+     "topic": "5.4",
+     "durationSec": 36.6
+    },
+    {
+     "code": "GA5-05",
+     "title": "Building Resilience",
+     "topic": "5.5",
+     "durationSec": 33.6
+    },
+    {
+     "code": "GA5-06",
+     "title": "Mistakes Are Teachers",
+     "topic": "5.6",
+     "durationSec": 34.8
+    },
+    {
+     "code": "GA5-07",
+     "title": "Du'a as an Emotional Anchor",
+     "topic": "5.7",
+     "durationSec": 38.1
+    },
+    {
+     "code": "GA5-08",
+     "title": "When to Involve Parents and Specialists",
+     "topic": "5.8",
+     "durationSec": 35.5
+    }
+   ]
+  },
+  {
+   "key": "m6",
+   "order": 6,
+   "title": "Module 6: How Generation Alpha Learns",
+   "titleUr": "جنریشن الفا کیسے سیکھتی ہے",
+   "meta": "8 lessons",
+   "lessons": [
+    {
+     "code": "GA6-01",
+     "title": "The 7-Minute Rule",
+     "topic": "6.1",
+     "durationSec": 35.5
+    },
+    {
+     "code": "GA6-02",
+     "title": "Move to Learn",
+     "topic": "6.2",
+     "durationSec": 34.7
+    },
+    {
+     "code": "GA6-03",
+     "title": "Story Beats Lecture",
+     "topic": "6.3",
+     "durationSec": 33.4
+    },
+    {
+     "code": "GA6-04",
+     "title": "Questions over Answers",
+     "topic": "6.4",
+     "durationSec": 36.8
+    },
+    {
+     "code": "GA6-05",
+     "title": "Give Them Choices",
+     "topic": "6.5",
+     "durationSec": 35.7
+    },
+    {
+     "code": "GA6-06",
+     "title": "Visual and Hands-On",
+     "topic": "6.6",
+     "durationSec": 33.0
+    },
+    {
+     "code": "GA6-07",
+     "title": "Gamify with Wisdom",
+     "topic": "6.7",
+     "durationSec": 34.5
+    },
+    {
+     "code": "GA6-08",
+     "title": "The Weekly Pledge that Sticks",
+     "topic": "6.8",
+     "durationSec": 32.5
+    }
+   ]
+  },
+  {
+   "key": "m7",
+   "order": 7,
+   "title": "Module 7: Tarbiyah with Mercy",
+   "titleUr": "رحمت کے ساتھ تربیت",
+   "meta": "7 lessons",
+   "lessons": [
+    {
+     "code": "GA7-01",
+     "title": "The Prophetic Model with Children",
+     "topic": "7.1",
+     "durationSec": 33.4
+    },
+    {
+     "code": "GA7-02",
+     "title": "Mercy Is the Method",
+     "topic": "7.2",
+     "durationSec": 36.3
+    },
+    {
+     "code": "GA7-03",
+     "title": "Correcting Without Shaming",
+     "topic": "7.3",
+     "durationSec": 35.6
+    },
+    {
+     "code": "GA7-04",
+     "title": "Clear, Kind Boundaries",
+     "topic": "7.4",
+     "durationSec": 34.4
+    },
+    {
+     "code": "GA7-05",
+     "title": "Praise Effort, Not Just Results",
+     "topic": "7.5",
+     "durationSec": 34.8
+    },
+    {
+     "code": "GA7-06",
+     "title": "Handling Disruption Calmly",
+     "topic": "7.6",
+     "durationSec": 33.4
+    },
+    {
+     "code": "GA7-07",
+     "title": "Love and Hope, Never Fear",
+     "topic": "7.7",
+     "durationSec": 36.2
+    }
+   ]
+  },
+  {
+   "key": "m8",
+   "order": 8,
+   "title": "Module 8: Parents and the Murabbi",
+   "titleUr": "والدین اور مربی",
+   "meta": "6 lessons",
+   "lessons": [
+    {
+     "code": "GA8-01",
+     "title": "Parents Are the First Murabbi",
+     "topic": "8.1",
+     "durationSec": 35.6
+    },
+    {
+     "code": "GA8-02",
+     "title": "Talking to Parents about Screens",
+     "topic": "8.2",
+     "durationSec": 33.2
+    },
+    {
+     "code": "GA8-03",
+     "title": "A Family Media Plan",
+     "topic": "8.3",
+     "durationSec": 33.7
+    },
+    {
+     "code": "GA8-04",
+     "title": "The Weekly Home Activity",
+     "topic": "8.4",
+     "durationSec": 31.1
+    },
+    {
+     "code": "GA8-05",
+     "title": "Your Own Screen Habits",
+     "topic": "8.5",
+     "durationSec": 36.2
+    },
+    {
+     "code": "GA8-06",
+     "title": "The Murabbi Gen Alpha Needs",
+     "topic": "8.6",
+     "durationSec": 35.5
+    }
+   ]
+  }
+ ]
+}

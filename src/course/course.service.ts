@@ -25,9 +25,11 @@ import { NotificationType } from '../notification/notification.schema';
 import { EmailService } from '../email/email.service';
 import asaasContent from './content/asaas-tier1.json';
 import asaasQuestions from './content/asaas-questions.json';
+import generationAlphaContent from './content/generation-alpha.json';
 import asaasFlipCharts from './content/asaas-flipcharts.json';
 
 export const ASAAS_KEY = 'asaas-tier1';
+export const GENERATION_ALPHA_KEY = 'generation-alpha';
 const MAX_AUDIO_BYTES = 15 * 1024 * 1024;
 const DAY_MS = 24 * 3600_000;
 
@@ -84,6 +86,7 @@ export class CourseService implements OnModuleInit, OnModuleDestroy {
   async onModuleInit() {
     try {
       await this.seedAsaas();
+      await this.seedGenerationAlpha();
       // The trainings that existed before the marketplace are open in it (and older ones are for murabbis).
       await this.courseModel.updateMany({ audience: { $exists: false } }, { $set: { audience: 'murabbi' } });
       await this.courseModel.updateMany({ published: { $exists: false } }, { $set: { published: true } });
@@ -142,10 +145,46 @@ export class CourseService implements OnModuleInit, OnModuleDestroy {
     }
   }
 
+  /**
+   * Generation Alpha: 60 short audio lessons for murabbis. Created hidden from
+   * the marketplace; an admin uploads its MP3s ("1.1 - Meet Generation
+   * Alpha.mp3" …) and then publishes it.
+   */
+  async seedGenerationAlpha() {
+    const c = generationAlphaContent as any;
+    let course = await this.courseModel.findOne({ key: GENERATION_ALPHA_KEY });
+    if (!course) {
+      const last = await this.courseModel.findOne().sort({ position: -1 }).select('position').lean();
+      try {
+        course = await this.courseModel.create({
+          key: GENERATION_ALPHA_KEY, title: c.title, titleUr: c.titleUr, audience: 'murabbi', tier: null,
+          summary: c.summary, summaryUr: c.summaryUr, category: c.category, badge: 'Generation Alpha',
+          published: false, position: (last?.position ?? 0) + 10,
+        });
+      } catch (err: any) {
+        if (err?.code !== 11000) throw err;
+        course = await this.courseModel.findOne({ key: GENERATION_ALPHA_KEY });
+      }
+    }
+    if (!course || await this.lessonModel.exists({ course: course._id })) return;
+    let order = 0;
+    for (const s of c.sections) {
+      const section = await this.sectionModel.findOneAndUpdate(
+        { course: course._id, key: s.key },
+        { $setOnInsert: { order: s.order, title: s.title, titleUr: s.titleUr, meta: s.meta } },
+        { upsert: true, new: true },
+      );
+      await this.lessonModel.insertMany(s.lessons.map((l: any) => ({
+        course: course._id, section: section._id, code: l.code, order: ++order, title: l.title, topic: l.topic, durationSec: l.durationSec,
+      })), { ordered: false }).catch((err) => { if (err?.code !== 11000) throw err; });
+    }
+    this.logger.log(`Seeded the Generation Alpha course: ${order} lessons.`);
+  }
+
   // ══ Helpers ════════════════════════════════════════════════════════════════
 
   /** Other courses (e.g. Asaas for Parents) register how to seed themselves, for the retry below. */
-  private readonly seeders = new Map<string, () => Promise<void>>();
+  private readonly seeders = new Map<string, () => Promise<void>>([[GENERATION_ALPHA_KEY, () => this.seedGenerationAlpha()]]);
   registerSeeder(key: string, seed: () => Promise<void>) { this.seeders.set(key, seed); }
 
   /** Trainings with their own certificate rules (and so their own completion checks). */
@@ -302,13 +341,22 @@ export class CourseService implements OnModuleInit, OnModuleDestroy {
     if (!files?.length) throw new BadRequestException('Choose the lesson audio files (MP3) to upload.');
     const lessons = await this.lessonModel.find({ course: course._id }).select('code audio').lean();
     const byCode = new Map(lessons.map((l) => [l.code.toLowerCase(), l]));
+    // Files named by lesson number also match ("1.1 - Meet Generation Alpha.mp3" → GA1-01, "4.1.mp3" → M4-01).
+    const byNumber = new Map<string, (typeof lessons)[number] | null>();
+    for (const l of lessons) {
+      const m = /^[a-z]*(\d+)-(\d+)$/i.exec(l.code);
+      if (!m) continue;
+      const n = `${+m[1]}.${+m[2]}`;
+      byNumber.set(n, byNumber.has(n) ? null : l); // ambiguous numbers don't match
+    }
     const matched: string[] = [];
     const unmatched: string[] = [];
     const rejected: { file: string; reason: string }[] = [];
 
     for (const f of files) {
       const code = f.originalname.toLowerCase().replace(/\.mp3$/, '').replace(/^[0-9a-f]{8}-/, '').trim();
-      const lesson = byCode.get(code);
+      const num = /^(\d+)\.(\d+)(?:\s*[-–—_ ]|$)/.exec(code);
+      const lesson = byCode.get(code) ?? (num ? byNumber.get(`${+num[1]}.${+num[2]}`) ?? undefined : undefined);
       if (!lesson) { unmatched.push(f.originalname); continue; }
       if (f.size > MAX_AUDIO_BYTES) { rejected.push({ file: f.originalname, reason: 'larger than 15 MB' }); continue; }
       if (!looksLikeMp3(f.buffer)) { rejected.push({ file: f.originalname, reason: 'not an MP3 file' }); continue; }
