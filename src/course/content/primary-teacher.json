@@ -1,0 +1,1050 @@
+{
+ "key": "primary-teacher",
+ "title": "Becoming a Primary Teacher",
+ "titleUr": "پرائمری ٹیچر بننے کا سفر",
+ "trainer": "Atiq ur Rehman Ayubi",
+ "summary": "Amanah, Professionalism aur Practice. A training by Atiq ur Rehman Ayubi (Founder, The Deenway School) on what it means to be a primary teacher: teaching as an Amanah, the 4 purposes of primary education, the 4 qualities and 8 professional principles, reflective teaching, mentors and feedback, and the stages every teacher passes through. Short Urdu audio lessons with an online workbook and a 5-question quiz.",
+ "summaryUr": "امانت، پیشہ ورانہ معیار اور مشق۔ عتیق الرحمٰن ایوبی (بانی، دی دین وے اسکول) کی تربیت: تدریس بطور امانت، پرائمری تعلیم کے چار مقاصد، چار خوبیاں اور آٹھ پیشہ ورانہ اصول، غور و فکر کے ساتھ تدریس، مینٹرز اور فیڈبیک، اور وہ مراحل جن سے ہر استاد گزرتا ہے۔ مختصر آڈیو اسباق، آن لائن ورک بک اور پانچ سوالوں کا کوئز۔",
+ "category": "Tier 2",
+ "badge": "Certified Primary Teacher",
+ "prerequisites": [
+  "asaas-tier1"
+ ],
+ "reflectionPrompt": "",
+ "questions": [
+  {
+   "question": "Muslim primary teacher ka perspective kaun sa hai?",
+   "questionEn": "What is the perspective of a Muslim primary teacher?",
+   "options": [
+    "In this world, for this world",
+    "In this world, for that world",
+    "Syllabus first",
+    "Result first"
+   ],
+   "correctIndex": 1,
+   "explanation": "We teach in this world, for that world (the Akhirah): teaching with sincere niyyah is an Amanah and an ibadah.",
+   "sourceLesson": "PT3-01",
+   "module": "Module 3: Primary Education ke 4 Purposes"
+  },
+  {
+   "question": "Teaching ko sab se behtar kaise bayan kiya ja sakta hai?",
+   "questionEn": "How is teaching best described?",
+   "options": [
+    "Sirf Science",
+    "Sirf Art",
+    "Science, Craft aur Art ka combination",
+    "Sirf experience"
+   ],
+   "correctIndex": 2,
+   "explanation": "Science tells us what works, Craft teaches how to do it, and Art tells us what suits this child at this moment.",
+   "sourceLesson": "PT2-05",
+   "module": "Module 2: Perspective: Teaching ek Amanah"
+  },
+  {
+   "question": "“Student first” ka kya matlab hai?",
+   "questionEn": "What does \"Student first\" mean?",
+   "options": [
+    "Subject har haal mein mukammal ho",
+    "Bachay ki learning aur wellbeing pehli priority ho",
+    "Student jo chahe woh kare",
+    "Sirf top students par focus"
+   ],
+   "correctIndex": 1,
+   "explanation": "Principle 1, Students' Learning First: every decision starts from the child's learning and wellbeing.",
+   "sourceLesson": "PT4-02",
+   "module": "Module 4: Professionalism: 4 Qualities aur 8 Principles"
+  },
+  {
+   "question": "Naya teacher Survival stage par ho to iska kya matlab hai?",
+   "questionEn": "What does it mean when a new teacher is at the Survival stage?",
+   "options": [
+    "Yeh development ka normal hissa hai",
+    "Teacher fail ho gaya hai",
+    "Teacher ko job chhor deni chahiye",
+    "Usay feedback ki zaroorat nahi"
+   ],
+   "correctIndex": 0,
+   "explanation": "Survival is a normal stage of the journey (Idealism, Survival, Developing Competence, Growth), not failure.",
+   "sourceLesson": "PT5-05",
+   "module": "Module 5: Practice: Reflection aur Feedback"
+  },
+  {
+   "question": "Behtareen observation feedback kaun sa hai?",
+   "questionEn": "What is the best observation feedback?",
+   "options": [
+    "Tamam kamzoriyan ek saath batana",
+    "Sirf “good lesson” kehna",
+    "Strength, Question, One next step",
+    "Staff meeting mein sab ke saamne batana"
+   ],
+   "correctIndex": 2,
+   "explanation": "Supportive feedback: a strength with evidence, a question that lets the teacher think, and one next step.",
+   "sourceLesson": "PT6-01",
+   "module": "Module 6: Coordinators: Supportive Feedback"
+  }
+ ],
+ "sections": [
+  {
+   "key": "welcome",
+   "order": 1,
+   "title": "Module 1: Welcome",
+   "titleUr": "خوش آمدید",
+   "meta": "5 lessons · about 4 min",
+   "lessons": [
+    {
+     "code": "PT1-01",
+     "slide": 1,
+     "title": "Welcome: Becoming a Primary Teacher",
+     "topic": "1.1",
+     "durationSec": 45.0,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "السلام علیکم ورحمۃ اللہ وبرکاتہ۔ Noor Circles کی اس training میں آپ سب teachers اور coordinators کو خوش آمدید۔"
+      },
+      {
+       "k": "p",
+       "t": "آج کے session کا عنوان ہے: Becoming a Primary Teacher۔ یعنی ایک Primary Teacher بننے کا سفر۔ یہ training Atiq ur Rehman Ayubi کی training material اور ان کے live session پر مبنی ہے، جو The Deenway School کے founder ہیں۔"
+      },
+      {
+       "k": "p",
+       "t": "اگلے ایک گھنٹے میں ہم صرف سنیں گے نہیں۔ ہم سوچیں گے، لکھیں گے اور آپس میں discussion بھی کریں گے۔ اس لیے اپنی workbook اور ایک pen اپنے پاس رکھ لیجیے۔"
+      }
+     ],
+     "trainerNotes": [
+      "Slide: Amanah, Professionalism aur Practice / Master Trainer: Atiq ur Rehman Ayubi / Founder, The Deenway School and multiple startups",
+      "Sab participants ke paas workbook aur pen check karein."
+     ]
+    },
+    {
+     "code": "PT1-02",
+     "slide": 2,
+     "title": "Niyyah aur Learning Outcomes",
+     "topic": "1.2",
+     "durationSec": 47.6,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "سب سے پہلے اپنی niyyah درست کرتے ہیں۔ ہم یہاں صرف certificate کے لیے نہیں بیٹھے۔ ہم اس لیے بیٹھے ہیں کہ جو بچے اللہ تعالیٰ نے ہمارے حوالے کیے ہیں، ہم ان کا حق بہتر طریقے سے ادا کر سکیں۔"
+      },
+      {
+       "k": "p",
+       "t": "اس session کے end تک، ان شاء اللہ، آپ چار کام کر سکیں گے۔ پہلا، teacher کے role کو ایک Amanah کے طور پر سمجھنا۔ دوسرا، Primary Education کے چار purposes بیان کرنا۔ تیسرا، آٹھ Professional Principles کو real classroom scenarios پر apply کرنا۔ اور چوتھا، reflection اور feedback کے ذریعے اپنی teaching practice کو بہتر بنانا۔"
+      }
+     ],
+     "trainerNotes": [
+      "Slide: Teacher ke role ko Amanah ke taur par samjhna / Primary Education ke 4 Purposes bayan karna / 8 Professional Principles ko scenarios par apply karna / Reflection aur feedback se apni practice behtar karna",
+      "Learning Outcomes board par likh dein aur end mein dobara dekhein."
+     ]
+    },
+    {
+     "code": "PT1-03",
+     "slide": 3,
+     "title": "Main teacher kyun hoon?",
+     "topic": "1.3",
+     "durationSec": 32.4,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "پہلا سوال، اور یہ سوال صرف آپ کے لیے ہے۔ آپ teacher کیوں ہیں؟ کیا یہ ایک job requirement ہے؟ کیا یہ personal growth ہے؟ یا یہ ایک ذمہ داری ہے جو آپ نے سوچ سمجھ کر قبول کی ہے؟"
+      },
+      {
+       "k": "p",
+       "t": "اپنی workbook میں صرف ایک جملہ لکھیے۔ کسی کو دکھانا ضروری نہیں، اس لیے بالکل سچ لکھیے۔ آپ کے پاس ایک minute ہے۔"
+      }
+     ],
+     "trainerNotes": [
+      "Slide: Workbook page par sirf ek jumla likhein / Job requirement? Personal growth? Ya Amanah?",
+      "Khamoshi rakhein. Kisi ko jawab sunane par majboor na karein.",
+      "Activity: 1:00 minutes"
+     ]
+    },
+    {
+     "code": "PT1-04",
+     "slide": 4,
+     "title": "Kya dekhna kaafi hai?",
+     "topic": "1.4",
+     "durationSec": 60.7,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "ایک مثال سوچیے۔ میں نے سو دفعہ flight میں سفر کیا ہے۔ میں نے ہر بار دیکھا ہے کہ cabin crew کیسے کام کرتا ہے۔ تو کیا مجھے cabin crew کی job مل جائے گی؟ نہیں۔ مجھے training لینی پڑے گی۔"
+      },
+      {
+       "k": "p",
+       "t": "اسی طرح آپ نے سو دفعہ دیکھا ہوگا کہ nurse injection کیسے لگاتی ہے۔ کیا آپ کسی کو injection لگا دیں گے؟ بالکل نہیں۔"
+      },
+      {
+       "k": "p",
+       "t": "لیکن teaching کے بارے میں ہماری society کا عام خیال کیا ہے؟ کہ teaching ہی تو کرنی ہے، اس میں کیا مشکل ہے۔ ہم سب نے سالوں تک teachers کو دیکھا ہے، اس لیے ہمیں لگتا ہے کہ ہمیں teaching آتی ہے۔"
+      },
+      {
+       "k": "p",
+       "t": "Degree ضروری ہے، مگر صرف degree کافی نہیں۔ ایک professional teacher کو knowledge بھی چاہیے، skill بھی چاہیے، اور practice بھی۔"
+      }
+     ],
+     "trainerNotes": [
+      "Slide: 100 flights dekhne se pilot nahi bante / 100 injections dekhne se nurse nahi bante / School mein parhne se teacher nahi bante / Knowledge + Skill + Practice",
+      "Poochein: 1 se 5 ke scale par humein professional training ki kitni zaroorat hai?"
+     ]
+    },
+    {
+     "code": "PT1-05",
+     "slide": 5,
+     "title": "Teen P: Perspective, Professionalism, Practice",
+     "topic": "1.5",
+     "durationSec": 39.3,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "آج کا پورا session تین الفاظ پر کھڑا ہے۔ تینوں P سے شروع ہوتے ہیں۔ Perspective، Professionalism، اور Practice۔"
+      },
+      {
+       "k": "p",
+       "t": "Perspective یہ کہ میں کون ہوں، اور میں کیوں پڑھا رہا ہوں یا پڑھا رہی ہوں۔ Professionalism یہ کہ میرے کام کا standard کیا ہے۔ اور Practice یہ کہ میں روزانہ اپنے آپ کو کیسے بہتر بناتا ہوں یا بناتی ہوں۔"
+      },
+      {
+       "k": "p",
+       "t": "میرے ساتھ دہرائیے۔ Perspective۔ Professionalism۔ Practice۔ جب یہ تینوں جمع ہوتے ہیں، تب ایک Primary Teacher تیار ہوتا ہے۔"
+      }
+     ],
+     "trainerNotes": [
+      "Slide: Perspective: main kaun hoon, kyun parhata hoon? / Professionalism: mera standard kya hai? / Practice: main roz kaise behtar hota hoon?",
+      "Participants se teenon alfaaz dobara buland awaz mein kehlwayein."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "perspective",
+   "order": 2,
+   "title": "Module 2: Perspective: Teaching ek Amanah",
+   "titleUr": "زاویۂ نظر: تدریس ایک امانت",
+   "meta": "6 lessons · about 6 min",
+   "lessons": [
+    {
+     "code": "PT2-01",
+     "slide": 6,
+     "title": "Teaching ek Amanah hai",
+     "topic": "2.1",
+     "durationSec": 81.5,
+     "transcript": [
+      {
+       "k": "ar",
+       "t": "خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ"
+      },
+      {
+       "k": "p",
+       "t": "اب شروع کرتے ہیں Part One: Perspective۔"
+      },
+      {
+       "k": "p",
+       "t": "اسلام میں teaching صرف ایک profession نہیں ہے۔ جب نیت خالص ہو تو یہ عبادت بن جاتی ہے۔ رسول اللہ صلی اللہ علیہ وسلم نے فرمایا: تم میں سب سے بہتر وہ ہے جو قرآن سیکھے اور سکھائے۔"
+      },
+      {
+       "k": "p",
+       "t": "اب ایک مثال لیجیے۔ فرض کریں میں آپ کو ایک bag دوں جس میں تین سو dollar ہوں، اور کہوں کہ یہ میری امانت ہے۔ آپ ہر وقت فکر میں رہیں گے کہ کہیں گم نہ ہو جائے۔ لیکن اگر گم ہو بھی جائے تو آپ تین سو dollar واپس کر سکتے ہیں۔"
+      },
+      {
+       "k": "p",
+       "t": "اب سوچیے۔ ایک بچہ روزانہ چار سے پانچ گھنٹے ہمارے پاس ہوتا ہے۔ اگر وہ گھنٹے ضائع ہو گئے تو کیا ہم وہ وقت واپس کر سکتے ہیں؟ نہیں کر سکتے۔ اسی لیے teaching ایک بہت بڑی Amanah ہے۔"
+      },
+      {
+       "k": "p",
+       "t": "ہمارے الفاظ بھی injection کی طرح ہوتے ہیں۔ وہ سیدھے بچے کی سوچ، اس کی personality اور اس کے confidence پر اثر کرتے ہیں۔ اس لیے classroom میں ہمارے منہ سے نکلنے والا ہر لفظ سوچا سمجھا ہونا چاہیے۔"
+      }
+     ],
+     "trainerNotes": [
+      "Slide: “The best among you are those who learn the Qur'an and teach it.” (Bukhari) / Teacher shape karta hai: Knowledge, Character, Faith / Sincere Niyyah ke saath teaching ibadah hai",
+      "Poochein: aap ko apne kisi teacher ka kaun sa jumla aaj tak yaad hai?"
+     ]
+    },
+    {
+     "code": "PT2-02",
+     "slide": 7,
+     "title": "Random shape ya desired shape?",
+     "topic": "2.2",
+     "durationSec": 65.9,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "کیا آپ نے کبھی کسی کو مٹی کا برتن بناتے دیکھا ہے؟ چکی گھومتی ہے، درمیان میں نرم مٹی ہوتی ہے، اور کمہار اپنی انگلیوں سے اسے shape دیتا ہے۔"
+      },
+      {
+       "k": "p",
+       "t": "اگر میں اور آپ بھی اس مٹی پر ہاتھ رکھ دیں تو کوئی نہ کوئی shape تو بن جائے گی۔ لیکن وہ ایک random shape ہوگی، desired shape نہیں ہوگی۔"
+      },
+      {
+       "k": "p",
+       "t": "بالکل یہی بات classroom میں ہے۔ اگر ہم training اور planning کے بغیر پڑھائیں گے، تو بچے پر کوئی نہ کوئی اثر تو ہوگا۔ لیکن وہ random outcome ہوگا، desired outcome نہیں ہوگا۔ اور یاد رکھیے، ایک young mind کو shape کرنا ایک برتن کو shape کرنے سے کہیں زیادہ مشکل ہے۔"
+      },
+      {
+       "k": "p",
+       "t": "اس کے لیے ہمیں اپنے اندر چار qualities پیدا کرنی ہوں گی۔ Patience، یعنی صبر۔ Wisdom، یعنی حکمت۔ Compassion، یعنی شفقت۔ اور Responsibility، یعنی ذمہ داری کا احساس۔"
+      }
+     ],
+     "trainerNotes": [
+      "Slide: Clay pot: haath rakhne se koi na koi shape ban jati hai / Sawal yeh hai: random ya desired? / Humein chahiye: Patience, Wisdom, Compassion, Responsibility",
+      "Agar ho sake to clay ya play-dough ka chhota sa demo karein."
+     ]
+    },
+    {
+     "code": "PT2-03",
+     "slide": 8,
+     "title": "Activity: TEACHING Acrostic",
+     "topic": "2.3",
+     "durationSec": 35.0,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "اب آپ کی باری ہے۔ Workbook میں TEACHING کا word لکھا ہوا ہے۔ ہر letter کے سامنے ایک ایسا word لکھیے جو teaching کے بارے میں آپ کے اپنے تجربے کو بیان کرے۔"
+      },
+      {
+       "k": "p",
+       "t": "کوئی جواب غلط نہیں ہے۔ اگر آپ کو T سے Tiring لکھنا ہے تو وہ بھی لکھ سکتے ہیں۔ دو minute لکھنے کے لیے ہیں، اور ایک minute اپنے partner کے ساتھ share کرنے کے لیے۔"
+      }
+     ],
+     "trainerNotes": [
+      "Slide: Har letter ke saamne ek lafz likhein jo aap ki reality bataye / T · E · A · C · H · I · N · G / Phir apne partner ke saath share karein",
+      "2 minute individual, 1 minute pair share. 2 ya 3 volunteers se ek ek lafz sunein.",
+      "Activity: 3:00 minutes"
+     ]
+    },
+    {
+     "code": "PT2-04",
+     "slide": 9,
+     "title": "TEACHING aur Ihsan",
+     "topic": "2.4",
+     "durationSec": 51.5,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "اب ہماری list دیکھیے۔ T سے Trustworthy۔ E سے Encouraging۔ A سے Active۔ C سے Caring۔ H سے Hard-working۔ I سے Inspiring۔ N سے Nurturing۔ اور G سے Guiding۔"
+      },
+      {
+       "k": "p",
+       "t": "ہو سکتا ہے آپ نے Tiring یا Challenging جیسے الفاظ بھی لکھے ہوں، اور یہ بھی سچ ہے۔ Teaching demanding ہے، مگر ساتھ ہی rewarding اور meaningful بھی ہے۔"
+      },
+      {
+       "k": "p",
+       "t": "ایک teacher کا کام school کی چھٹی کے ساتھ ختم نہیں ہوتا۔ وہ lesson prepare کرتا ہے، اپنی teaching پر reflect کرتا ہے، اور اپنے students کی wellbeing کی فکر کرتا ہے۔ اس مسلسل کوشش کا نام Ihsan ہے، یعنی ہر کام کو بہترین طریقے سے کرنے کی کوشش۔"
+      }
+     ],
+     "trainerNotes": [
+      "Slide: Trustworthy · Encouraging · Active · Caring / Hard-working · Inspiring · Nurturing · Guiding / Ihsan: har kaam mein excellence ki koshish",
+      "Participants ke alfaaz ko is list ke saath compare karein."
+     ]
+    },
+    {
+     "code": "PT2-05",
+     "slide": 10,
+     "title": "Science, Craft ya Art?",
+     "topic": "2.5",
+     "durationSec": 72.4,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "اب ایک دلچسپ سوال۔ کیا teaching ایک science ہے، ایک craft ہے، یا ایک art ہے؟"
+      },
+      {
+       "k": "p",
+       "t": "جو لوگ اسے science کہتے ہیں، ان کی دلیل یہ ہے کہ teaching میں evidence ہوتا ہے۔ ہم Learning Outcomes بناتے ہیں، assessment کرتے ہیں، اور دیکھتے ہیں کہ بچے نے واقعی سیکھا یا نہیں۔"
+      },
+      {
+       "k": "p",
+       "t": "جو اسے craft کہتے ہیں، وہ کہتے ہیں کہ یہ practice سے آتی ہے۔ Piano کی key دبانے سے آواز تو نکل آتی ہے، لیکن صرف آواز نکالنے والے کو pianist نہیں کہتے۔ اسی طرح classroom management اور clear explanation سالوں کی practice سے آتی ہے۔"
+      },
+      {
+       "k": "p",
+       "t": "اور جو اسے art کہتے ہیں، ان کے مطابق اس میں creativity، empathy اور wisdom چاہیے۔"
+      },
+      {
+       "k": "p",
+       "t": "صحیح جواب یہ ہے کہ teaching تینوں کا combination ہے۔ Science ہمیں بتاتی ہے کہ کیا کام کرتا ہے۔ Craft ہمیں سکھاتا ہے کہ کیسے کرنا ہے۔ اور Art ہمیں بتاتا ہے کہ اس بچے کے لیے، اس وقت، کیا مناسب ہے۔"
+      }
+     ],
+     "trainerNotes": [
+      "Slide: Science: child development, learning methods, research / Craft: practice se classroom management aur explanation / Art: creativity, empathy, sensitivity, wisdom",
+      "Poochein: aap in teenon mein se kis mein strong hain, aur kis par kaam karna hai?"
+     ]
+    },
+    {
+     "code": "PT2-06",
+     "slide": 11,
+     "title": "Har bacha unique hai",
+     "topic": "2.6",
+     "durationSec": 49.8,
+     "transcript": [
+      {
+       "k": "ar",
+       "t": "وَلَقَدْ كَرَّمْنَا بَنِي آدَمَ"
+      },
+      {
+       "k": "p",
+       "t": "Teaching اس لیے بھی complex ہے کہ کوئی دو بچے ایک جیسے نہیں ہوتے۔ ان کی abilities مختلف ہیں، personalities مختلف ہیں، emotional state مختلف ہے، اور family background بھی مختلف ہے۔"
+      },
+      {
+       "k": "p",
+       "t": "لیکن ایک چیز سب میں common ہے، اور وہ ہے عزت۔ سورۃ بنی اسرائیل میں اللہ تعالیٰ کے ارشاد کا مفہوم ہے کہ ہم نے آدم کی اولاد کو عزت دی۔"
+      },
+      {
+       "k": "p",
+       "t": "تو جو بچہ first آتا ہے، وہ بھی قابلِ عزت ہے۔ اور جو بچہ back bench پر خاموش بیٹھا ہے، وہ بھی اتنا ہی قابلِ عزت ہے۔ ہمیں ہر student کے ساتھ respect، justice اور compassion کا معاملہ کرنا ہے۔"
+      }
+     ],
+     "trainerNotes": [
+      "Slide: Abilities · Personalities · Emotional states · Family backgrounds / “And We have certainly honored the children of Adam.” (Qur'an 17:70) / Respect · Justice · Compassion",
+      "Ayat ki Arabic slide par hogi. Trainer khud tilawat kar sakte hain."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "purposes",
+   "order": 3,
+   "title": "Module 3: Primary Education ke 4 Purposes",
+   "titleUr": "پرائمری تعلیم کے چار مقاصد",
+   "meta": "6 lessons · about 5 min",
+   "lessons": [
+    {
+     "code": "PT3-01",
+     "slide": 12,
+     "title": "Primary Education ke 4 Purposes",
+     "topic": "3.1",
+     "durationSec": 52.4,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "اب ایک بنیادی سوال۔ Primary Education آخر ہے کس لیے؟"
+      },
+      {
+       "k": "p",
+       "t": "اکثر education systems کا خلاصہ ایک جملے میں نکالا جائے تو وہ یہ ہے: In this world, for this world۔ یعنی اس دنیا میں، اسی دنیا کے لیے۔"
+      },
+      {
+       "k": "p",
+       "t": "ایک Muslim teacher کا perspective اس سے بڑا ہے: In this world, for that world۔ ہم اس دنیا میں رہ کر، آخرت کو سامنے رکھ کر پڑھاتے ہیں۔ Math بھی پڑھائیں گے، Science بھی پڑھائیں گے، اور پوری competence سے پڑھائیں گے۔ لیکن مقصد بڑا ہوگا۔"
+      },
+      {
+       "k": "p",
+       "t": "اس perspective سے Primary Education کے چار purposes ہیں۔ Ta'lim، Tarbiyah، Care and Wellbeing، اور Recognizing Individual Abilities۔ آئیے ایک ایک کر کے دیکھتے ہیں۔"
+      }
+     ],
+     "trainerNotes": [
+      "Slide: 1. Ta'lim: Knowledge / 2. Tarbiyah: Character Development / 3. Care and Wellbeing / 4. Recognizing Individual Abilities / In this world, for that world",
+      "“In this world, for that world” ko board par likhein. Yeh live session ka markazi jumla tha."
+     ]
+    },
+    {
+     "code": "PT3-02",
+     "slide": 13,
+     "title": "1. Ta'lim: Knowledge",
+     "topic": "3.2",
+     "durationSec": 51.5,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "پہلا purpose ہے Ta'lim، یعنی knowledge۔ بچے reading، writing اور numeracy سیکھتے ہیں۔ دنیا کو سمجھتے ہیں، اور اسلام کا علم حاصل کرتے ہیں۔ ہمیں worldly knowledge اور religious understanding، دونوں کو ساتھ لے کر چلنا ہے۔"
+      },
+      {
+       "k": "p",
+       "t": "یہاں ایک practical بات یاد رکھیے۔ Pre-primary کا بچہ زیادہ تر dependent ہوتا ہے۔ Secondary کا student زیادہ تر independent ہوتا ہے۔ لیکن primary کا بچہ درمیان میں ہے، یعنی interdependent ہے۔"
+      },
+      {
+       "k": "p",
+       "t": "اس لیے اسے صرف target نہ دیں کہ یہ کام کر کے لے آؤ۔ اسے step by step بتائیں۔ پہلے یہ کرنا ہے، پھر یہ، اور پھر یہ۔ Clear instructions دینا primary teacher کی ایک بنیادی skill ہے۔"
+      }
+     ],
+     "trainerNotes": [
+      "Slide: Reading, Writing, Numeracy / Understanding of the world / Knowledge of Islam / Step by step instructions dein",
+      "Ek participant se kahein ke 'haath dhona' sirf 4 steps mein samjhayein."
+     ]
+    },
+    {
+     "code": "PT3-03",
+     "slide": 14,
+     "title": "2. Tarbiyah: Character",
+     "topic": "3.3",
+     "durationSec": 58.9,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "دوسرا purpose ہے Tarbiyah، یعنی character development۔ رسول اللہ صلی اللہ علیہ وسلم کے ارشاد کا مفہوم ہے کہ مجھے اچھے اخلاق کی تکمیل کے لیے بھیجا گیا ہے۔"
+      },
+      {
+       "k": "p",
+       "t": "ہم بچوں میں honesty، respect، patience، responsibility اور kindness پیدا کرنا چاہتے ہیں۔ لیکن یہ چیزیں صرف chart لگانے سے نہیں آتیں۔ بچہ سن کر کم، اور دیکھ کر زیادہ سیکھتا ہے۔"
+      },
+      {
+       "k": "p",
+       "t": "اگر میں class میں late آ کر punctuality پر lecture دوں، تو بچہ میرا lecture نہیں، میرا late آنا یاد رکھے گا۔ اس لیے Tarbiyah کا پہلا tool teacher کا اپنا عمل ہے۔"
+      },
+      {
+       "k": "p",
+       "t": "ایک بات اور۔ Society میں کئی غلط چیزیں آہستہ آہستہ normal ہو جاتی ہیں۔ ہمیں حکمت کے ساتھ، سوال پوچھ کر، بچوں کو صحیح اور غلط کا فرق سمجھانا ہے۔"
+      }
+     ],
+     "trainerNotes": [
+      "Slide: Honesty · Respect · Patience · Responsibility · Kindness / “I was sent to perfect good character.” (Musnad Ahmad) / Bacha sun kar kam, dekh kar zyada seekhta hai",
+      "Poochein: is hafte aap ka kaun sa amal bachon ne copy kiya?"
+     ]
+    },
+    {
+     "code": "PT3-04",
+     "slide": 15,
+     "title": "3. Care and Wellbeing",
+     "topic": "3.4",
+     "durationSec": 48.0,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "تیسرا purpose ہے Care and Wellbeing۔ اس میں تین چیزیں ہیں۔ Physical safety، emotional wellbeing، اور moral development۔"
+      },
+      {
+       "k": "p",
+       "t": "Physical safety میں classroom کے sharp corners، furniture اور playground سب شامل ہیں۔ لیکن emotional safety اکثر نظر نہیں آتی۔ مثال کے طور پر، جب ہم پوری class کے سامنے دو بچوں کا comparison کرتے ہیں، تو ایک بچے کا confidence ٹوٹ جاتا ہے۔"
+      },
+      {
+       "k": "p",
+       "t": "خود سے ایک سوال پوچھیے۔ کیا میری class میں ہر بچہ یہ محسوس کرتا ہے کہ وہ safe ہے، respected ہے، اور valued ہے؟ جو بچہ خوف میں ہو، اس کے لیے سیکھنا مشکل ہو جاتا ہے۔"
+      }
+     ],
+     "trainerNotes": [
+      "Slide: Physical safety / Emotional wellbeing / Moral development / Bacha school mein safe, respected aur valued mehsoos kare",
+      "Coordinators: apne school ka ek safety gap note karein."
+     ]
+    },
+    {
+     "code": "PT3-05",
+     "slide": 16,
+     "title": "4. Individual Abilities",
+     "topic": "3.5",
+     "durationSec": 66.3,
+     "transcript": [
+      {
+       "k": "ar",
+       "t": "إِنَّ اللَّهَ يَأْمُرُ بِالْعَدْلِ وَالْإِحْسَانِ"
+      },
+      {
+       "k": "p",
+       "t": "چوتھا purpose ہے ہر بچے کی individual abilities کو پہچاننا۔ کوئی بچہ جلدی سیکھتا ہے، کوئی تھوڑا وقت لیتا ہے۔ وقت زیادہ لینے کا مطلب یہ نہیں کہ بچہ کمزور ہے۔"
+      },
+      {
+       "k": "p",
+       "t": "ہم کبھی کبھی بے خیالی میں label لگا دیتے ہیں۔ یہ تو weak ہے۔ یہ slow ہے۔ یہ naughty ہے۔ بچہ یہ label سنتا ہے، پھر اس پر یقین کر لیتا ہے، اور پھر ویسا ہی بن جاتا ہے۔"
+      },
+      {
+       "k": "p",
+       "t": "اس لیے language بدلیے۔ یہ نہ کہیں کہ تم Math میں weak ہو۔ یہ کہیں کہ تمہیں ابھی یہ concept نہیں آیا، ہم مل کر اس پر کام کریں گے۔ لفظ 'ابھی' بچے کے لیے امید کا دروازہ کھول دیتا ہے۔"
+      },
+      {
+       "k": "p",
+       "t": "سورۃ النحل میں اللہ تعالیٰ کے حکم کا مفہوم ہے کہ اللہ عدل اور احسان کا حکم دیتا ہے۔ ہماری class بھی اسی عدل اور احسان کی جگہ ہونی چاہیے۔"
+      }
+     ],
+     "trainerNotes": [
+      "Slide: Har bacha apni speed se seekhta hai / Strengths identify karein, label na karein / “Indeed, Allah commands justice and excellence.” (Qur'an 16:90)",
+      "Board par do columns banayein: Label aur Better Language."
+     ]
+    },
+    {
+     "code": "PT3-06",
+     "slide": 17,
+     "title": "Pair Discussion: 4 Purposes Audit",
+     "topic": "3.6",
+     "durationSec": 36.3,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "اب اپنے partner کے ساتھ تین سوالوں پر بات کیجیے۔ آپ کے school میں ان چار purposes میں سے کون سا سب سے strong ہے؟ کون سا سب سے زیادہ ignore ہوتا ہے؟ اور کل سے آپ کون سا ایک practical step لے سکتے ہیں؟"
+      },
+      {
+       "k": "p",
+       "t": "Coordinators سے درخواست ہے کہ وہ پورے school کو سامنے رکھ کر جواب دیں، اور teachers اپنی class کو سامنے رکھیں۔ آپ کے پاس تین minute ہیں۔"
+      }
+     ],
+     "trainerNotes": [
+      "Slide: Aap ke school mein kaun sa purpose sab se strong hai? / Kaun sa sab se zyada ignore hota hai? / Kal se ek practical step kya ho sakta hai?",
+      "Do pairs se sirf 'practical step' sunein.",
+      "Activity: 3:00 minutes"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "professionalism",
+   "order": 4,
+   "title": "Module 4: Professionalism: 4 Qualities aur 8 Principles",
+   "titleUr": "پیشہ ورانہ معیار: چار خوبیاں اور آٹھ اصول",
+   "meta": "6 lessons · about 8 min",
+   "lessons": [
+    {
+     "code": "PT4-01",
+     "slide": 18,
+     "title": "Professional teacher ki 4 qualities",
+     "topic": "4.1",
+     "durationSec": 104.6,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "اب آتے ہیں Part Two: Professionalism۔ Professional وہ نہیں جو صرف اپنا task پورا کر دے۔ Professional teacher کے پاس چار qualities ہوتی ہیں۔"
+      },
+      {
+       "k": "p",
+       "t": "پہلی، Ikhlas، یعنی sincerity۔ لیکن ایک غلطی سے بچیے۔ ہم اکثر کہتے ہیں کہ میں تمہاری بھلائی کے لیے ڈانٹ رہا ہوں۔ مگر سامنے والے کو ہمارا اخلاص یاد نہیں رہتا، صرف ہمارا رویہ یاد رہتا ہے۔ اس لیے اخلاص مٹھاس کے ساتھ ہونا چاہیے۔"
+      },
+      {
+       "k": "p",
+       "t": "دوسری، Amanah۔ جب کوئی بچہ یا colleague آپ کو اپنا مسئلہ بتائے، تو اسے staff room کی گفتگو نہ بنائیے۔ کبھی وہ صرف اپنے دل کا بوجھ ہلکا کرنا چاہتا ہے۔ جیسے دودھ ابل رہا ہو تو ہم چولہا بند کر دیتے ہیں۔ بس اس کا چولہا بند کیجیے، آگ نہ بڑھائیے۔ البتہ اگر بات بچے کی safety کی ہو، تو school کے ذمہ دار شخص کو بتانا بھی Amanah کا حصہ ہے۔"
+      },
+      {
+       "k": "p",
+       "t": "تیسری، Adl، یعنی justice۔ اس کا بہترین formula حدیث میں ہے۔ اپنے بھائی کے لیے وہی پسند کرو جو اپنے لیے پسند کرتے ہو۔ جو رویہ آپ کو اپنے لیے پسند ہے، وہی رویہ اپنے students کو دیجیے۔"
+      },
+      {
+       "k": "p",
+       "t": "اور چوتھی، Rahmah، یعنی compassion۔ Give and take business میں ہوتا ہے۔ Rahmah میں صرف دینا ہوتا ہے۔ جو علم اور skill آپ کے پاس ہے، اسے بانٹیے۔ بچے ہماری liability نہیں ہیں، وہ ہماری responsibility ہیں۔ Liability کو انسان بوجھ سمجھتا ہے، اور responsibility میں ownership ہوتی ہے۔"
+      }
+     ],
+     "trainerNotes": [
+      "Slide: Ikhlas: mithaas ke saath / Amanah: secret keeper banein / Adl: jo apne liye pasand, wohi dusron ke liye / Rahmah: sirf dena",
+      "Child safety ka masla kabhi raaz nahi rakha jata. Apne school ka reporting process yahan batayein."
+     ]
+    },
+    {
+     "code": "PT4-02",
+     "slide": 19,
+     "title": "8 Principles: 1 se 4",
+     "topic": "4.2",
+     "durationSec": 78.5,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "اب professional conduct کے آٹھ principles دیکھتے ہیں۔"
+      },
+      {
+       "k": "p",
+       "t": "Number one: Place Students' Learning First۔ Student first کا مطلب subject first نہیں ہے۔ اگر بچہ رو رہا ہے، بھوکا ہے، یا بیمار ہے، اور ہم کہیں کہ page number twenty کھولو، تو یہ syllabus first ہے، student first نہیں۔ ہم bus driver نہیں کہ چالیس minute میں بس منزل پر پہنچانی ہے، چاہے سواریاں راستے میں رہ جائیں۔"
+      },
+      {
+       "k": "p",
+       "t": "Number two: Maintain High Standards۔ اپنا ایک standard خود طے کیجیے۔ کوئی دیکھے یا نہ دیکھے، آپ کہیں کہ میں اس سے کم quality deliver نہیں کروں گا۔ یہی Ihsan ہے۔"
+      },
+      {
+       "k": "p",
+       "t": "Number three: Honesty and Integrity۔ Integrity کا مطلب ہے کہ میں سامنے اور پیچھے ایک جیسا ہوں۔ نہ بچوں کی غیبت، نہ parents کی، نہ colleagues کی، اور نہ admin کی۔"
+      },
+      {
+       "k": "p",
+       "t": "Number four: Maintain Strong Knowledge۔ تین چیزوں کا علم بڑھاتے رہیے۔ اپنا subject، teaching methods، اور بچوں کی سمجھ۔ آج books، courses اور AI tools سب موجود ہیں۔ بس یہ یاد رکھیے کہ AI کی ہر بات verify کرنی ہے۔"
+      }
+     ],
+     "trainerNotes": [
+      "Slide: 1. Students' Learning First / 2. High Standards (Ihsan) / 3. Honesty and Integrity / 4. Strong Knowledge",
+      "Bus driver wali misaal par rukein aur poochein: hum kab syllabus first ho jate hain?"
+     ]
+    },
+    {
+     "code": "PT4-03",
+     "slide": 20,
+     "title": "8 Principles: 5 se 8",
+     "topic": "4.3",
+     "durationSec": 82.0,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "Number five: Continue Learning۔ ہر دو مہینے بعد اپنی skills کا self-audit کیجیے۔ پوچھیے کہ کیا میں آج کے بچے کے لیے relevant ہوں؟ کیا میری skills up to date ہیں؟"
+      },
+      {
+       "k": "p",
+       "t": "Number six: Reflect on Your Practice۔ ہم سب کے گھر میں ایک آئینہ ہے۔ جب وہ چہرے کا داغ دکھاتا ہے تو ہم آئینہ نہیں توڑتے، داغ صاف کرتے ہیں۔ ہمیں ایک self-accountability mirror بھی چاہیے، جس میں ہم اپنی کمی خود دیکھ سکیں۔"
+      },
+      {
+       "k": "p",
+       "t": "Number seven: Build Positive Professional Relationships۔ Colleagues، teaching assistants اور school leaders، سب ایک team ہیں۔ Teaching assistant کو صرف یہ نہ کہیں کہ بچوں کو دیکھ لیں۔ اسے clear role دیں۔ کس group کے ساتھ بیٹھنا ہے، کیا سکھانا ہے، اور کب آپ کو بتانا ہے۔"
+      },
+      {
+       "k": "p",
+       "t": "Number eight: Work with Parents۔ Parents ہمارے partners ہیں۔ صرف WhatsApp message کر دینا engagement نہیں ہے۔ اللہ نے کان دو دیے ہیں اور زبان ایک۔ اس لیے parent meeting میں زیادہ سنیے، کم بولیے، اور blame game سے بچیے۔ وقت ختم ہو جائے تو دوسری meeting طے کر لیجیے، مگر بات ادھوری نہ چھوڑیے۔"
+      }
+     ],
+     "trainerNotes": [
+      "Slide: 5. Continue Learning / 6. Reflect on Practice / 7. Positive Professional Relationships / 8. Work with Parents",
+      "Parents ki baat teen qism ki hoti hai: concern, question, comment. Pehle pehchanein ke yeh kaun si hai."
+     ]
+    },
+    {
+     "code": "PT4-04",
+     "slide": 21,
+     "title": "Naam, Daam, Kaam",
+     "topic": "4.4",
+     "durationSec": 62.4,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "اب ایک چھوٹا سا formula، جو آپ کو پورے career میں کام آئے گا۔ تین الفاظ ہیں۔ نام، دام، اور کام۔"
+      },
+      {
+       "k": "p",
+       "t": "نام یعنی عزت اور شہرت۔ دام یعنی salary۔ اور کام یعنی آپ کی quality of work۔"
+      },
+      {
+       "k": "p",
+       "t": "جو شخص صرف نام اور دام کے پیچھے بھاگتا ہے، اس کا کام کمزور ہو جاتا ہے۔ اور جو اپنے کام پر focus کرتا ہے، اس کے لیے نام اور دام کے راستے بھی کھلتے ہیں، ان شاء اللہ۔"
+      },
+      {
+       "k": "p",
+       "t": "اس کا یہ مطلب نہیں کہ مناسب salary آپ کا حق نہیں۔ بالکل حق ہے، اور ادارے کی ذمہ داری بھی ہے۔ مطلب صرف یہ ہے کہ آپ کی توجہ کا مرکز آپ کا کام ہو۔"
+      },
+      {
+       "k": "p",
+       "t": "تو جلدی سے بتائیے۔ کس کے پیچھے نہیں بھاگنا؟ نام اور دام۔ اور focus کس پر رکھنا ہے؟ کام پر۔"
+      }
+     ],
+     "trainerNotes": [
+      "Slide: Naam: izzat aur shohrat / Daam: salary / Kaam: quality of work / Focus kis par?",
+      "Aakhri do sawal participants se zor se karwayein."
+     ]
+    },
+    {
+     "code": "PT4-05",
+     "slide": 22,
+     "title": "Scenarios: Aap kya karenge?",
+     "topic": "4.5",
+     "durationSec": 56.7,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "اب ان principles کو real life میں آزماتے ہیں۔ آپ کے سامنے تین scenarios ہیں۔"
+      },
+      {
+       "k": "p",
+       "t": "Scenario A۔ آپ دیکھتے ہیں کہ ایک senior colleague ایسا teaching method استعمال کر رہے ہیں جس سے آپ متفق نہیں ہیں۔ آپ کیا کریں گے؟"
+      },
+      {
+       "k": "p",
+       "t": "Scenario B۔ آپ کی class میں group activity چل رہی ہے، اور teaching assistant ایک طرف خالی کھڑی ہیں۔ آپ کیا کریں گے؟"
+      },
+      {
+       "k": "p",
+       "t": "Scenario C۔ School gate پر ایک parent سب کے سامنے اپنے بچے کی complaint شروع کر دیتے ہیں۔ آپ کیا کہیں گے؟"
+      },
+      {
+       "k": "p",
+       "t": "اپنے group میں ایک scenario چن لیجیے، اور workbook میں لکھیے کہ آپ کا پہلا جملہ کیا ہوگا، اور آپ کون سا principle apply کر رہے ہیں۔ آپ کے پاس چار minute ہیں۔"
+      }
+     ],
+     "trainerNotes": [
+      "Slide: A: Colleague ka teaching method aap ko ghalat lagta hai / B: Teaching Assistant class mein khali khara hai / C: Parent school gate par sab ke saamne complaint karta hai",
+      "Har group ko alag scenario dein. Zor 'pehla jumla' par rakhein.",
+      "Activity: 4:00 minutes"
+     ]
+    },
+    {
+     "code": "PT4-06",
+     "slide": 23,
+     "title": "Scenarios: Expert guidance",
+     "topic": "4.6",
+     "durationSec": 71.5,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "آئیے دیکھتے ہیں کہ professional جواب کیا ہو سکتا ہے۔"
+      },
+      {
+       "k": "p",
+       "t": "Scenario A میں فوراً judge نہ کریں۔ پہلے observe کریں اور وجہ سمجھیں۔ پھر اپنے mentor سے ایک learning question کی طرح پوچھیں: میں نے یہ method دیکھا، میں سمجھنا چاہتی ہوں کہ یہ کس situation میں بہتر کام کرتا ہے؟"
+      },
+      {
+       "k": "p",
+       "t": "Scenario B میں غلطی اکثر assistant کی نہیں، ہماری planning کی ہوتی ہے۔ کہیے: مجھے آپ کی support چاہیے۔ آپ اس group کے ساتھ بیٹھ کر counting کروا دیں، اور جو بچہ اٹک جائے اس کا نام مجھے بتا دیں۔"
+      },
+      {
+       "k": "p",
+       "t": "Scenario C میں مسکرا کر سنیے، مگر سب کے سامنے بچے کی confidential بات نہ کیجیے۔ کہیے: آپ کی بات میرے لیے اہم ہے۔ میں اسے پوری توجہ سے سننا چاہتا ہوں۔ کیا ہم کل چھٹی کے بعد دس minute بیٹھ جائیں؟ اور اگر بچہ آپ کی class کا نہیں ہے، تو parent کو عزت کے ساتھ class teacher تک پہنچا دیجیے۔"
+      }
+     ],
+     "trainerNotes": [
+      "Slide: A: Pehle observe karein, phir mentor se learning question poochein / B: Clear role dein: kaun, kya, kab / C: Friendly rahein, private meeting tay karein",
+      "In jawabat ko groups ke apne jawabat ke saath compare karein."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "practice",
+   "order": 5,
+   "title": "Module 5: Practice: Reflection aur Feedback",
+   "titleUr": "مشق: غور و فکر اور فیڈبیک",
+   "meta": "5 lessons · about 4 min",
+   "lessons": [
+    {
+     "code": "PT5-01",
+     "slide": 24,
+     "title": "Placement: Proactive Learner banein",
+     "topic": "5.1",
+     "durationSec": 45.0,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "اب آتے ہیں Part Three: Practice۔ چاہے آپ school placement پر ہوں، یا نئی job شروع کی ہو، یا دس سال کا experience ہو، یہ حصہ آپ کے لیے ہے۔"
+      },
+      {
+       "k": "p",
+       "t": "دو طرح کے teachers ہوتے ہیں۔ ایک reactive، جو بس دن گزارتا ہے۔ جو مسئلہ آیا، اسے دیکھ لیا۔ دوسرا proactive، جو پہلے سے تیاری کرتا ہے، mentor سے مشورہ لیتا ہے، سوال پوچھتا ہے، اور اپنی غلطی سے سیکھتا ہے۔"
+      },
+      {
+       "k": "p",
+       "t": "سوال پوچھنا کمزوری نہیں ہے۔ ایک successful teacher تین چیزیں ساتھ لے کر چلتا ہے۔ Humility، willingness to learn، اور patience۔"
+      }
+     ],
+     "trainerNotes": [
+      "Slide: Tayyari karein / Mentor se advice lein / Sawal poochein / Ghalti se seekhein / Humility · Willingness to learn · Patience",
+      "Participants khud ko 1 se 5 par rate karein: reactive ya proactive?"
+     ]
+    },
+    {
+     "code": "PT5-02",
+     "slide": 25,
+     "title": "Reflective Teaching: 3 Steps",
+     "topic": "5.2",
+     "durationSec": 71.1,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "Reflection کا مطلب صرف پیچھے مڑ کر دیکھنا نہیں ہے۔ اس کے تین steps ہیں۔ پہلا، lesson میں کیا ہوا؟ دوسرا، کیوں ہوا؟ اور تیسرا، اگلی بار میں کیا بہتر کروں؟"
+      },
+      {
+       "k": "p",
+       "t": "اس کے لیے ایک Event Notebook بنائیے۔ سال میں تقریباً پونے دو سو سے دو سو working days ہوتے ہیں۔ ان میں کئی دن ایسے ہوں گے جب کوئی واقعہ آپ کو حیران کرے گا، پریشان کرے گا، یا رلا دے گا۔ شاید کسی دن resign کرنے کا بھی دل چاہے۔"
+      },
+      {
+       "k": "p",
+       "t": "اس دن صرف واقعے کا نام لکھ لیجیے۔ پھر جب ذہن ٹھنڈا ہو، تو پندرہ minute بیٹھ کر اس پر سوچیے۔ اس سے پہلے کیا ہوا تھا؟ میں نے کیا کہا تھا؟ ہو سکتا ہے وجہ میں خود ہوں، اور ہو سکتا ہے وجہ کچھ اور ہو۔"
+      },
+      {
+       "k": "p",
+       "t": "بس یہ یاد رکھیے کہ reflection honest بھی ہو اور constructive بھی۔ مقصد خود کو ملامت کرنا نہیں، خود کو بہتر بنانا ہے۔"
+      }
+     ],
+     "trainerNotes": [
+      "Slide: 1. Observe: kya hua? / 2. Think: kyun hua? / 3. Improve: ab kya behtar karoon? / Event Notebook: 5 lines rozana",
+      "Workbook ka Event Notebook template dikhayein."
+     ]
+    },
+    {
+     "code": "PT5-03",
+     "slide": 26,
+     "title": "Activity: Surprising Event",
+     "topic": "5.3",
+     "durationSec": 36.3,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "اب اسے practice کرتے ہیں۔ پچھلے چند ہفتوں کا کوئی ایک classroom event یاد کیجیے جس نے آپ کو surprise کیا ہو۔"
+      },
+      {
+       "k": "p",
+       "t": "Workbook میں تین حصے لکھیے۔ کیا ہوا؟ کیوں ہوا؟ اور اگلی بار میں کیا مختلف کروں گا یا کروں گی؟ بچوں یا colleagues کے نام نہ لکھیے۔"
+      },
+      {
+       "k": "p",
+       "t": "آپ کے پاس چار minute ہیں۔ تین minute لکھنے کے لیے، اور ایک minute اپنے partner کو صرف تیسرا حصہ سنانے کے لیے۔"
+      }
+     ],
+     "trainerNotes": [
+      "Slide: Ek classroom event jisne aap ko surprise kiya / Kya hua? · Kyun hua? · Agli baar kya karenge? / Bachon aur colleagues ke naam na likhein",
+      "Jin participants ke paas class nahi, woh apni student life ka event likh sakte hain.",
+      "Activity: 4:00 minutes"
+     ]
+    },
+    {
+     "code": "PT5-04",
+     "slide": 27,
+     "title": "Mentors aur Feedback Loop",
+     "topic": "5.4",
+     "durationSec": 57.2,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "Mentor ایک experienced teacher ہوتا ہے جو ہمیں classroom practice سمجھنے، teaching strategies بنانے، اور professionally grow کرنے میں مدد دیتا ہے۔ اس کا feedback criticism نہیں، guidance ہے۔"
+      },
+      {
+       "k": "p",
+       "t": "لیکن feedback کے بارے میں balance رکھیے۔ ہر ایک کی بات کو سر پر سوار نہ کریں۔ اور اپنے آپ کو feedback سے بے نیاز بھی نہ سمجھیں۔"
+      },
+      {
+       "k": "p",
+       "t": "اپنا ایک feedback loop بنائیے۔ اس میں ایسے لوگ رکھیے جنہوں نے خود کچھ achieve کیا ہو، اور جو آپ کے لیے مخلص ہوں۔ ایک سے زیادہ لوگ ہوں، تاکہ آپ کو 360 degree view ملے۔"
+      },
+      {
+       "k": "p",
+       "t": "جب feedback ملے تو چار کام کیجیے۔ پہلے سنیے، بغیر صفائی دیے۔ پھر لکھیے۔ پھر class میں try کیجیے۔ اور پھر دوبارہ پوچھیے کہ کیا بہتری آئی۔"
+      }
+     ],
+     "trainerNotes": [
+      "Slide: Feedback guidance hai, criticism nahi / Feedback un se lein jo mukhlis aur experienced hon / Ek se zyada log, 360 degree view / Sunein · Likhein · Try karein · Dobara poochein",
+      "Participants apne feedback loop ke 2 naam workbook mein likhein."
+     ]
+    },
+    {
+     "code": "PT5-05",
+     "slide": 28,
+     "title": "Teacher Development ke 4 Stages",
+     "topic": "5.5",
+     "durationSec": 54.1,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "ہر teacher کچھ stages سے گزرتا ہے۔ پہلی stage ہے Idealism۔ بہت جوش ہوتا ہے، لگتا ہے کہ ہم سب کچھ بدل دیں گے۔"
+      },
+      {
+       "k": "p",
+       "t": "دوسری stage ہے Survival۔ اب class سنبھالنا ہی سب سے بڑا challenge لگتا ہے۔ اگر آپ اس stage پر ہیں تو گھبرائیے نہیں۔ یہ failure نہیں ہے، یہ سفر کا ایک normal حصہ ہے۔"
+      },
+      {
+       "k": "p",
+       "t": "تیسری stage ہے Developing Competence۔ اب سمجھ آنے لگتا ہے کہ کون سی strategy کب کام کرتی ہے۔ اور چوتھی stage ہے Growth۔ اب آپ نئے methods کے ساتھ experiment کرتے ہیں، اور دوسروں کی بھی مدد کرتے ہیں۔"
+      },
+      {
+       "k": "p",
+       "t": "ایک لمحے کے لیے سوچیے، اور workbook میں نشان لگائیے۔ آج میں کس stage پر ہوں؟"
+      }
+     ],
+     "trainerNotes": [
+      "Slide: 1. Idealism: josh aur motivation / 2. Survival: class sambhalna / 3. Developing Competence: strategies samajhna / 4. Growth: experiment aur improvement",
+      "Yaad dilayein ke yeh label nahi, sirf aaj ki position hai."
+     ]
+    }
+   ]
+  },
+  {
+   "key": "coordinators",
+   "order": 6,
+   "title": "Module 6: Coordinators: Supportive Feedback",
+   "titleUr": "کوآرڈینیٹرز: مددگار فیڈبیک",
+   "meta": "2 lessons · about 2 min",
+   "lessons": [
+    {
+     "code": "PT6-01",
+     "slide": 29,
+     "title": "Coordinators: Supportive Feedback",
+     "topic": "6.1",
+     "durationSec": 69.8,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "اب خاص طور پر coordinators سے بات کرتے ہیں۔ Teachers بھی سنیں، کیونکہ آپ بھی کسی دن کسی کے mentor بنیں گے۔"
+      },
+      {
+       "k": "p",
+       "t": "Classroom observation کا مقصد teacher کو پکڑنا نہیں، اسے support کرنا ہے۔ اگر teacher آپ کو دیکھ کر ڈر جائے، تو آپ اصل class کبھی نہیں دیکھ سکیں گے۔"
+      },
+      {
+       "k": "p",
+       "t": "Feedback کے لیے تین steps یاد رکھیے۔ پہلا، ایک strength بتائیے، evidence کے ساتھ۔ صرف good lesson نہ کہیں۔ کہیے کہ جب آپ نے سوال پوچھ کر پانچ second انتظار کیا، تو تین نئے بچوں نے ہاتھ اٹھایا۔"
+      },
+      {
+       "k": "p",
+       "t": "دوسرا، ایک سوال پوچھیے۔ آپ کے خیال میں group work کے دوران پچھلی row کیا کر رہی تھی؟ یہ سوال teacher کو خود سوچنے کا موقع دیتا ہے۔"
+      },
+      {
+       "k": "p",
+       "t": "تیسرا، صرف ایک next step طے کیجیے۔ ایک وقت میں دس کمزوریاں بتائیں گے تو teacher ایک پر بھی کام نہیں کر سکے گا۔ اور آخر میں follow-up کی date ضرور رکھیے۔"
+      }
+     ],
+     "trainerNotes": [
+      "Slide: Observation ka maqsad support hai, pakarna nahi / 1. Strength: evidence ke saath / 2. Question: teacher ko sochne dein / 3. One next step: sirf ek target / Follow-up ki date tay karein",
+      "Yeh hissa original PDF mein nahi tha. Coordinators ke liye add kiya gaya hai."
+     ]
+    },
+    {
+     "code": "PT6-02",
+     "slide": 30,
+     "title": "Role Play: 3-Step Feedback",
+     "topic": "6.2",
+     "durationSec": 28.9,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "اب اپنے partner کے ساتھ role play کیجیے۔ ایک person coordinator بنے گا، اور دوسرا teacher۔"
+      },
+      {
+       "k": "p",
+       "t": "Situation یہ ہے۔ Lesson اچھا تھا، لیکن teacher نے پورے lesson میں صرف front row کے بچوں سے سوال پوچھے۔ Coordinator تین steps میں feedback دے گا۔ Strength، question، اور one next step۔ آپ کے پاس دو minute ہیں۔"
+      }
+     ],
+     "trainerNotes": [
+      "Slide: Ek coordinator, ek teacher / Strength → Question → One next step",
+      "Ek pair ko demo ke liye bulayein, sirf agar woh khushi se tayyar hon.",
+      "Activity: 2:00 minutes"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "wrap-up",
+   "order": 7,
+   "title": "Module 7: Wrap-up: Action Plan",
+   "titleUr": "اختتام: عملی منصوبہ",
+   "meta": "2 lessons · about 2 min",
+   "lessons": [
+    {
+     "code": "PT7-01",
+     "slide": 32,
+     "title": "Action Plan: Professional Development Record",
+     "topic": "7.1",
+     "durationSec": 42.8,
+     "transcript": [
+      {
+       "k": "p",
+       "t": "اب سب سے اہم کام۔ اپنے Professional Development Record میں دو goals لکھیے۔ پہلا goal، آپ classroom میں support staff کے ساتھ اپنے کام کو کیسے بہتر بنائیں گے۔ دوسرا goal، اپنی teaching practice کا وہ ایک area جس پر آپ reflect کریں گے اور اسے بہتر کریں گے۔"
+      },
+      {
+       "k": "p",
+       "t": "ہر goal کے ساتھ لکھیے: کیا کرنا ہے، کیسے کرنا ہے، کب تک کرنا ہے، اور کون آپ کو check کرے گا۔ ایک minute ابھی شروع کرنے کے لیے ہے، باقی آج ہی گھر جا کر مکمل کیجیے۔"
+      }
+     ],
+     "trainerNotes": [
+      "Slide: 1-B · 2-C · 3-B · 4-A · 5-C / Goal 1: support staff ke saath behtar kaam / Goal 2: teaching practice ka ek area / Kya? · Kaise? · Kab tak? · Kaun check karega?",
+      "Coordinators 2 hafte baad in goals ka follow-up karein.",
+      "Activity: 1:00 minutes"
+     ]
+    },
+    {
+     "code": "PT7-02",
+     "slide": 33,
+     "title": "Lifelong Journey",
+     "topic": "7.2",
+     "durationSec": 60.2,
+     "transcript": [
+      {
+       "k": "ar",
+       "t": "رَبِّ زِدْنِي عِلْمًا"
+      },
+      {
+       "k": "p",
+       "t": "آج ہم نے تین چیزیں سیکھیں۔ Perspective، کہ teaching ایک Amanah ہے، in this world, for that world۔ Professionalism، کہ چار qualities اور آٹھ principles ہمارا standard ہیں۔ اور Practice، کہ reflection اور feedback سے ہم روز بہتر ہوتے ہیں۔"
+      },
+      {
+       "k": "p",
+       "t": "Teacher بننا ایک دن کا کام نہیں، یہ پوری زندگی کا سفر ہے۔ آج آپ جو ایک حرف، ایک دعا، یا ایک اچھی عادت سکھائیں گے، وہ بچہ شاید چالیس سال بعد بھی اس پر عمل کر رہا ہو۔ امید ہے کہ یہ آپ کے لیے صدقہ جاریہ بنے گا۔"
+      },
+      {
+       "k": "p",
+       "t": "اللہ تعالیٰ ہمیں اس امانت کا حق ادا کرنے کی توفیق دے، ہمارے علم میں اضافہ فرمائے، اور ہمارے بچوں کو دنیا اور آخرت کی کامیابی عطا فرمائے۔ آمین۔"
+      },
+      {
+       "k": "p",
+       "t": "جزاکم اللہ خیراً۔ السلام علیکم ورحمۃ اللہ وبرکاتہ۔"
+      }
+     ],
+     "trainerNotes": [
+      "Slide: Perspective · Professionalism · Practice / Teaching: ek Sadaqah Jariyah / رَبِّ زِدْنِي عِلْمًا / JazakAllah Khair",
+      "Session group dua par khatam karein. Learning Outcomes dobara dekhein."
+     ]
+    }
+   ]
+  }
+ ]
+}
