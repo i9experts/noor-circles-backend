@@ -42,6 +42,7 @@ import { JournalModule }       from './journal/journal.module';
 import { HostModule }          from './host/host.module';
 import { RegisterModule }      from './register/register.module';
 import { ParentJournalModule } from './parent-journal/parent-journal.module';
+import { CourseWorkbookModule } from './course-workbook/course-workbook.module';
 
 @Module({
   imports: [
@@ -98,6 +99,7 @@ import { ParentJournalModule } from './parent-journal/parent-journal.module';
     HostModule,
     RegisterModule,
     ParentJournalModule,
+    CourseWorkbookModule,
   ],
   providers: [
     // Apply rate limiting globally

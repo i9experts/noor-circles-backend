@@ -26,10 +26,12 @@ import { EmailService } from '../email/email.service';
 import asaasContent from './content/asaas-tier1.json';
 import asaasQuestions from './content/asaas-questions.json';
 import generationAlphaContent from './content/generation-alpha.json';
+import primaryTeacherContent from './content/primary-teacher.json';
 import asaasFlipCharts from './content/asaas-flipcharts.json';
 
 export const ASAAS_KEY = 'asaas-tier1';
 export const GENERATION_ALPHA_KEY = 'generation-alpha';
+export const PRIMARY_TEACHER_KEY = 'primary-teacher';
 const MAX_AUDIO_BYTES = 15 * 1024 * 1024;
 const DAY_MS = 24 * 3600_000;
 
@@ -87,6 +89,7 @@ export class CourseService implements OnModuleInit, OnModuleDestroy {
     try {
       await this.seedAsaas();
       await this.seedGenerationAlpha();
+      await this.seedPrimaryTeacher();
       // The trainings that existed before the marketplace are open in it (and older ones are for murabbis).
       await this.courseModel.updateMany({ audience: { $exists: false } }, { $set: { audience: 'murabbi' } });
       await this.courseModel.updateMany({ published: { $exists: false } }, { $set: { published: true } });
@@ -152,20 +155,36 @@ export class CourseService implements OnModuleInit, OnModuleDestroy {
    * Meet Generation Alpha.mp3" …) and then publishes it.
    */
   async seedGenerationAlpha() {
-    const c = generationAlphaContent as any;
-    let course = await this.courseModel.findOne({ key: GENERATION_ALPHA_KEY });
+    await this.seedFromContent(GENERATION_ALPHA_KEY, generationAlphaContent, 'Generation Alpha');
+  }
+
+  /**
+   * Becoming a Primary Teacher (Atiq ur Rehman Ayubi): 32 Urdu audio lessons
+   * from the live training's script, with an online workbook (see
+   * course-workbook) and a 5-question quiz; the certificate needs the quiz
+   * only. Created hidden; an admin uploads the MP3s ("1.1 ….mp3" → PT1-01)
+   * and then publishes it.
+   */
+  async seedPrimaryTeacher() {
+    await this.seedFromContent(PRIMARY_TEACHER_KEY, primaryTeacherContent, 'Becoming a Primary Teacher');
+  }
+
+  /** Creates a training from its content file (hidden from the marketplace) and its lessons, once. */
+  private async seedFromContent(key: string, content: unknown, name: string) {
+    const c = content as any;
+    let course = await this.courseModel.findOne({ key });
     if (!course) {
       const last = await this.courseModel.findOne().sort({ position: -1 }).select('position').lean();
       try {
         course = await this.courseModel.create({
-          key: GENERATION_ALPHA_KEY, title: c.title, titleUr: c.titleUr, audience: 'murabbi', tier: null,
+          key, title: c.title, titleUr: c.titleUr, audience: 'murabbi', tier: null, trainer: c.trainer,
           summary: c.summary, summaryUr: c.summaryUr, category: c.category, badge: c.badge, prerequisites: c.prerequisites,
           questions: c.questions, reflectionPrompt: c.reflectionPrompt, reflectionMinChars: c.reflectionMinChars,
           published: false, position: (last?.position ?? 0) + 10,
         });
       } catch (err: any) {
         if (err?.code !== 11000) throw err;
-        course = await this.courseModel.findOne({ key: GENERATION_ALPHA_KEY });
+        course = await this.courseModel.findOne({ key });
       }
     }
     if (!course || await this.lessonModel.exists({ course: course._id })) return;
@@ -178,16 +197,19 @@ export class CourseService implements OnModuleInit, OnModuleDestroy {
       );
       await this.lessonModel.insertMany(s.lessons.map((l: any) => ({
         course: course._id, section: section._id, code: l.code, order: ++order, title: l.title, topic: l.topic,
-        durationSec: l.durationSec, transcript: l.transcript,
+        durationSec: l.durationSec, transcript: l.transcript, trainerNotes: l.trainerNotes,
       })), { ordered: false }).catch((err) => { if (err?.code !== 11000) throw err; });
     }
-    this.logger.log(`Seeded the Generation Alpha course: ${order} lessons.`);
+    this.logger.log(`Seeded the ${name} course: ${order} lessons.`);
   }
 
   // ══ Helpers ════════════════════════════════════════════════════════════════
 
   /** Other courses (e.g. Asaas for Parents) register how to seed themselves, for the retry below. */
-  private readonly seeders = new Map<string, () => Promise<void>>([[GENERATION_ALPHA_KEY, () => this.seedGenerationAlpha()]]);
+  private readonly seeders = new Map<string, () => Promise<void>>([
+    [GENERATION_ALPHA_KEY, () => this.seedGenerationAlpha()],
+    [PRIMARY_TEACHER_KEY, () => this.seedPrimaryTeacher()],
+  ]);
   registerSeeder(key: string, seed: () => Promise<void>) { this.seeders.set(key, seed); }
 
   /** Trainings with their own certificate rules (and so their own completion checks). */
