@@ -187,7 +187,8 @@ export class CourseService implements OnModuleInit, OnModuleDestroy {
         course = await this.courseModel.findOne({ key });
       }
     }
-    if (!course || await this.lessonModel.exists({ course: course._id })) return;
+    if (!course) return;
+    if (await this.lessonModel.exists({ course: course._id })) return this.backfillSlides(course._id, c);
     let order = 0;
     for (const s of c.sections) {
       const section = await this.sectionModel.findOneAndUpdate(
@@ -197,10 +198,18 @@ export class CourseService implements OnModuleInit, OnModuleDestroy {
       );
       await this.lessonModel.insertMany(s.lessons.map((l: any) => ({
         course: course._id, section: section._id, code: l.code, order: ++order, title: l.title, topic: l.topic,
-        durationSec: l.durationSec, transcript: l.transcript, trainerNotes: l.trainerNotes,
+        durationSec: l.durationSec, transcript: l.transcript, trainerNotes: l.trainerNotes, slide: l.slide ?? null,
       })), { ordered: false }).catch((err) => { if (err?.code !== 11000) throw err; });
     }
     this.logger.log(`Seeded the ${name} course: ${order} lessons.`);
+  }
+
+  /** Courses seeded before lessons kept their slide number get it from the content file, by lesson code. */
+  private async backfillSlides(courseId: Types.ObjectId, c: any) {
+    const ops = c.sections.flatMap((s: any) => s.lessons).filter((l: any) => l.slide).map((l: any) => ({
+      updateOne: { filter: { course: courseId, code: l.code, slide: null }, update: { $set: { slide: l.slide } } },
+    }));
+    if (ops.length) await this.lessonModel.bulkWrite(ops);
   }
 
   // ══ Helpers ════════════════════════════════════════════════════════════════
@@ -360,11 +369,11 @@ export class CourseService implements OnModuleInit, OnModuleDestroy {
     return { message: `${dto.questions.length} question${dto.questions.length === 1 ? '' : 's'} saved.`, count: dto.questions.length };
   }
 
-  /** Bulk upload: each file is matched to its lesson by name ("m4-01.mp3" → M4-01). */
+  /** Bulk upload: each file is matched to its lesson by name ("m4-01.mp3" → M4-01, "1.1 ….mp3", "Slide-12.mp3"). */
   async uploadAudio(key: string, files: Express.Multer.File[]) {
     const course = await this.course(key);
     if (!files?.length) throw new BadRequestException('Choose the lesson audio files (MP3) to upload.');
-    const lessons = await this.lessonModel.find({ course: course._id }).select('code audio').lean();
+    const lessons = await this.lessonModel.find({ course: course._id }).select('code audio slide').lean();
     const byCode = new Map(lessons.map((l) => [l.code.toLowerCase(), l]));
     // Files named by lesson number also match ("1.1 - Meet Generation Alpha.mp3" → GA1-01, "4.1.mp3" → M4-01).
     const byNumber = new Map<string, (typeof lessons)[number] | null>();
@@ -374,6 +383,8 @@ export class CourseService implements OnModuleInit, OnModuleDestroy {
       const n = `${+m[1]}.${+m[2]}`;
       byNumber.set(n, byNumber.has(n) ? null : l); // ambiguous numbers don't match
     }
+    // Files named by slide also match, for courses recorded from a deck ("Slide-12.mp3" → the lesson from slide 12).
+    const bySlide = new Map(lessons.filter((l) => l.slide).map((l) => [l.slide!, l]));
     const matched: string[] = [];
     const unmatched: string[] = [];
     const rejected: { file: string; reason: string }[] = [];
@@ -381,7 +392,10 @@ export class CourseService implements OnModuleInit, OnModuleDestroy {
     for (const f of files) {
       const code = f.originalname.toLowerCase().replace(/\.mp3$/, '').replace(/^[0-9a-f]{8}-/, '').trim();
       const num = /^(\d+)\.(\d+)(?:\s*[-–—_ ]|$)/.exec(code);
-      const lesson = byCode.get(code) ?? (num ? byNumber.get(`${+num[1]}.${+num[2]}`) ?? undefined : undefined);
+      const slide = /^slide[\s_-]*(\d+)(?:\s*[-–—_ ]|$)/.exec(code);
+      const lesson = byCode.get(code)
+        ?? (num ? byNumber.get(`${+num[1]}.${+num[2]}`) : undefined)
+        ?? (slide ? bySlide.get(+slide[1]) : undefined);
       if (!lesson) { unmatched.push(f.originalname); continue; }
       if (f.size > MAX_AUDIO_BYTES) { rejected.push({ file: f.originalname, reason: 'larger than 15 MB' }); continue; }
       if (!looksLikeMp3(f.buffer)) { rejected.push({ file: f.originalname, reason: 'not an MP3 file' }); continue; }

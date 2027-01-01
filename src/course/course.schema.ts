@@ -225,6 +225,10 @@ export class CourseLesson {
   @Prop({ type: [String], default: [] })
   trainerNotes: string[];
 
+  /** The slide this lesson was recorded from, when the course came from a slide deck ("Slide-12.mp3" uploads match it). */
+  @Prop({ type: Number, default: null })
+  slide: number | null;
+
   @Prop({ type: LessonAudioSchema, default: () => ({}) })
   audio: LessonAudio;
 }

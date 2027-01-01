@@ -1,8 +1,10 @@
 import { Types } from 'mongoose';
 import { API, bearer, createApp, E2EContext, seedWorld } from './helpers';
 import { PRIMARY_TEACHER_WORKBOOK } from '../../src/course-workbook/course-workbook.pages';
+import { CourseService } from '../../src/course/course.service';
 
 const KEY = 'primary-teacher';
+const mp3 = (n = 4000) => Buffer.concat([Buffer.from('ID3'), Buffer.alloc(n, 7)]);
 
 describe('Becoming a Primary Teacher: course, workbook and quiz-only certificate', () => {
   let ctx: E2EContext;
@@ -109,5 +111,22 @@ describe('Becoming a Primary Teacher: course, workbook and quiz-only certificate
     expect(pass.body.data.certificate).toBeTruthy();
     const a = await ctx.db.collection('courseassignments').findOne({ user: new Types.ObjectId(w.A.id) , course: (await ctx.db.collection('courses').findOne({ key: KEY }))!._id });
     expect(a!.certifiedAt).toBeTruthy();
+  });
+
+  it('matches audio named by slide ("Slide-12.mp3"); the quiz slide has no lesson', async () => {
+    const c = await ctx.db.collection('courses').findOne({ key: KEY });
+    // A course seeded before lessons kept their slide gets it back from the content file.
+    await ctx.db.collection('courselessons').updateMany({ course: c!._id }, { $set: { slide: null } });
+    await ctx.app.get(CourseService).onModuleInit();
+    expect(await ctx.db.collection('courselessons').countDocuments({ course: c!._id, slide: null })).toBe(0);
+    expect(await ctx.db.collection('courselessons').findOne({ course: c!._id, slide: 32 })).toMatchObject({ code: 'PT7-01' });
+
+    const req = ctx.http().post(`${API}/course/${KEY}/audio`).set(bearer(w.admin));
+    for (const f of ['Slide-01.mp3', 'slide 12.mp3', 'Slide-31.mp3', 'Slide-33.mp3']) req.attach('files', mp3(), f);
+    const r = await req;
+    expect(r.status).toBe(201);
+    expect(r.body.data.matched).toEqual(['PT1-01', 'PT3-01', 'PT7-02']);
+    expect(r.body.data.unmatched).toEqual(['Slide-31.mp3']);
+    expect(r.body.data.missing).toHaveLength(29);
   });
 });
